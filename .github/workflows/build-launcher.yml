@@ -10,21 +10,27 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: |
+            6.0.x
+            8.0.x
 
       - name: Setup MSBuild
         uses: microsoft/setup-msbuild@v2
 
-      - name: Restore NuGet packages
-        run: nuget restore "Zelda 3 Launcher.sln"
-
-      - name: Build Release
-        run: msbuild "Zelda 3 Launcher.sln" /p:Configuration=Release
+      - name: Restore & Build
+        run: |
+          nuget restore "Zelda 3 Launcher.sln"
+          msbuild "Zelda 3 Launcher.sln" /p:Configuration=Release /p:OutputPath=C:\build_output\
         env:
           MSBUILDDISABLENODEREUSE: 1
 
       - name: Upload Launcher Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: Zelda3-Launcher-CHT
-          path: "**/bin/Release/*.exe"
+          path: C:\build_output\*.exe
