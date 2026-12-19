@@ -576,22 +576,22 @@ namespace Zelda_3_Launcher
                 .FirstOrDefault(n => n.Checked).Text;
 
             // Controller assignments
-            buttonAssignAll.Text = "Up";
+            buttonAssignAll.Text = "上";
             ControllerMappings(textBoxDpadUp);
 
-            buttonAssignAll.Text = "Down";
+            buttonAssignAll.Text = "下";
             ControllerMappings(textBoxDpadDown);
 
-            buttonAssignAll.Text = "Left";
+            buttonAssignAll.Text = "左";
             ControllerMappings(textBoxDpadLeft);
 
-            buttonAssignAll.Text = "Right";
+            buttonAssignAll.Text = "右";
             ControllerMappings(textBoxDpadRight);
 
-            buttonAssignAll.Text = "Select";
+            buttonAssignAll.Text = "選擇";
             ControllerMappings(textBoxSelect);
 
-            buttonAssignAll.Text = "Start";
+            buttonAssignAll.Text = "開始";
             ControllerMappings(textBoxStart);
 
             buttonAssignAll.Text = "A";
@@ -613,49 +613,49 @@ namespace Zelda_3_Launcher
             ControllerMappings(textBoxR);
 
             // Assorted functionality assignments
-            buttonAssignAll.Text = "Reset";
+            buttonAssignAll.Text = "重設遊戲";
             AssortedMappings(textBoxReset);
 
-            buttonAssignAll.Text = "Pause";
+            buttonAssignAll.Text = "暫停遊戲";
             AssortedMappings(textBoxPause);
 
-            buttonAssignAll.Text = "Increase Window Size";
+            buttonAssignAll.Text = "放大視窗";
             AssortedMappings(textBoxIncreaseWindowSize);
 
-            buttonAssignAll.Text = "Decrease Window Size";
+            buttonAssignAll.Text = "縮小視窗";
             AssortedMappings(textBoxDecreaseWindowSize);
 
-            buttonAssignAll.Text = "Volume Up";
+            buttonAssignAll.Text = "調高音量";
             AssortedMappings(textBoxVolumeUp);
 
-            buttonAssignAll.Text = "Volume Down";
+            buttonAssignAll.Text = "調低音量";
             AssortedMappings(textBoxVolumeDown);
 
-            buttonAssignAll.Text = "Restore Health";
+            buttonAssignAll.Text = "恢復生命";
             AssortedMappings(textBoxLife);
 
-            buttonAssignAll.Text = "One Key";
+            buttonAssignAll.Text = "獲得鑰匙";
             AssortedMappings(textBoxKey);
 
-            buttonAssignAll.Text = "No Clip";
+            buttonAssignAll.Text = "穿牆模式";
             AssortedMappings(textBoxNoClip);
 
-            buttonAssignAll.Text = "Turbo";
+            buttonAssignAll.Text = "遊戲加速";
             AssortedMappings(textBoxTurbo);
 
-            buttonAssignAll.Text = "Toggle Replay Speed";
+            buttonAssignAll.Text = "切換重播速度";
             AssortedMappings(textBoxToggleReplay);
 
-            buttonAssignAll.Text = "Stop Replay";
+            buttonAssignAll.Text = "停止重播";
             AssortedMappings(textBoxStopReplay);
 
-            buttonAssignAll.Text = "Toggle Renderer";
+            buttonAssignAll.Text = "切換渲染器";
             AssortedMappings(textBoxRenderer);
 
-            buttonAssignAll.Text = "Toggle FPS";
+            buttonAssignAll.Text = "切換 FPS 顯示";
             AssortedMappings(textBoxFPS);
 
-            buttonAssignAll.Text = "Assign All";
+            buttonAssignAll.Text = "全部指定";
             EnableWindow(true);
         }
 

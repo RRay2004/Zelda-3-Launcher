@@ -17,20 +17,20 @@ namespace Zelda_3_Launcher
 
         private void Launch_click(object sender, EventArgs e)
         {
-            this.launch.Text = "Launching...";
+            this.launch.Text = "啟動中...";
             this.Enabled = false;
 
             this.build.Enabled = false;
             this.settings.Enabled = false;
 
-            this.launch.Text = "Running...";
+            this.launch.Text = "執行中...";
             this.WindowState = FormWindowState.Minimized;
             if (RunProcess("cmd.exe", "/C zelda3.exe"))
             {
-                MessageBox.Show("Error occurred while launching Zelda 3.\n\nPlease refer to " + Path.Combine(Program.currentDirectory, "zelda3.log") + " for further details.");
+                MessageBox.Show("啟動遊戲時發生錯誤。\n\n詳細資訊請參閱：" + Path.Combine(Program.currentDirectory, "zelda3.log"));
             }
 
-            this.launch.Text = "Launch Zelda 3";
+            this.launch.Text = "啟動 眾神的三角神力";
             this.Enabled = true;
 
             this.build.Enabled = true;
@@ -41,7 +41,7 @@ namespace Zelda_3_Launcher
 
         private void Build_Click(object sender, EventArgs e)
         {
-            this.build.Text = "Downloading...";
+            this.build.Text = "下載中...";
             this.build.Enabled = false;
 
             this.launch.Enabled = false;
@@ -71,7 +71,7 @@ namespace Zelda_3_Launcher
 
             if (!File.Exists(Path.Combine(Program.repoDir, "zelda3.sfc")))
             {
-                MessageBox.Show("No ROM provided. Process cancelled.", "No ROM", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("未提供ROM，程序已取消。", "缺少 ROM", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 UpdateMainForm();
                 return;
             }
@@ -107,7 +107,7 @@ namespace Zelda_3_Launcher
                 }
             }
 
-            this.build.Text = "Building...";
+            this.build.Text = "建置中...";
 
             progressCompile.Visible = true;
             labelCompileStatus.Visible = true;
@@ -120,7 +120,7 @@ namespace Zelda_3_Launcher
             File.AppendAllText(Program.currentDirectory + "\\zelda3.log", "Starting commandline processess...");
 
             progressCompile.Value++;
-            labelCompileStatus.Text = "Modifying python311._pth...";
+            labelCompileStatus.Text = "正在修改 python311._pth...";
             // Modify python311._pth to allow for pip installation
             File.Move(python311, python311Old);
             using (var pythonFile = File.AppendText(python311))
@@ -135,34 +135,34 @@ namespace Zelda_3_Launcher
 
             // Download pip
             progressCompile.Value++;
-            labelCompileStatus.Text = "Downloading pip...";
+            labelCompileStatus.Text = "正在下載pip...";
             if (RunProcess("cmd.exe", "/C " + pythonEXE + @" .\assets\get-pip.py"))
             {
-                MessageBox.Show("Error occurred while downloding pip.\n\nPlease refer to " + Path.Combine(Program.currentDirectory, "zelda3.log") + " for further details.");
+                MessageBox.Show("下載pip時發生錯誤。\n\n詳細資訊請參閱：" + Path.Combine(Program.currentDirectory, "zelda3.log"));
                 return;
             }
 
             // Install dependencies
             progressCompile.Value++;
-            labelCompileStatus.Text = "Installing dependencies...";
+            labelCompileStatus.Text = "正在安裝相依套件...";
             if (RunProcess("cmd.exe", @"/C " + pythonEXE + " -m pip install --upgrade pip pillow pyyaml"))
             {
-                MessageBox.Show("Error occurred while installing/updating dependencies.\n\nPlease refer to " + Path.Combine(Program.currentDirectory, "zelda3.log") + " for further details.");
+                MessageBox.Show("安裝／更新相依套件時發生錯誤。\n\n詳細資訊請參閱：" + Path.Combine(Program.currentDirectory, "zelda3.log"));
                 return;
             }
 
             // Extract assets
             progressCompile.Value++;
-            labelCompileStatus.Text = "Extracting assets...";
+            labelCompileStatus.Text = "正在提取遊戲資源...";
             if (RunProcess("cmd.exe", @"/C cd .\assets && python restool.py --extract-from-rom"))
             {
-                MessageBox.Show("Error occurred while extracting resources.\n\nPlease refer to " + Path.Combine(Program.currentDirectory, "zelda3.log") + " for further details.");
+                MessageBox.Show("提取遊戲資源時發生錯誤。\n\n詳細資訊請參閱：" + Path.Combine(Program.currentDirectory, "zelda3.log"));
                 return;
             }
 
             // Need to make some small modifications to bat before exectuting
             progressCompile.Value++;
-            labelCompileStatus.Text = "Modifying installation bat...";
+            labelCompileStatus.Text = "正在修改安裝批次檔...";
             var batOld = Path.Combine(Program.repoDir, "run_with_tcc.bat");
             var batNew = Path.Combine(Program.repoDir, "radzprower.bat");
             using (var pythonFile = File.AppendText(batNew))
@@ -175,21 +175,21 @@ namespace Zelda_3_Launcher
 
             // build zelda3.exe
             progressCompile.Value++;
-            labelCompileStatus.Text = "Building zelda3.exe...";
+            labelCompileStatus.Text = "正在建置 zelda3.exe...";
             if (RunProcess("cmd.exe", @"/C radzprower.bat"))
             {
-                MessageBox.Show("Error occurred while building executable.\n\nPlease refer to " + Path.Combine(Program.currentDirectory, "zelda3.log") + " for further details.");
+                MessageBox.Show("建置執行檔時發生錯誤。\n\n詳細資訊請參閱：" + Path.Combine(Program.currentDirectory, "zelda3.log"));
                 return;
             }
 
-            labelCompileStatus.Text = "Backing up zelda3.ini...";
+            labelCompileStatus.Text = "正在備份 zelda3.ini...";
             var iniFile = Path.Combine(Program.repoDir, "zelda3.ini");
             var iniCopy = Path.Combine(Program.repoDir, "saves", "zelda3.ini");
 
             if (File.Exists(iniCopy)) File.Delete(iniCopy);
             File.Move(iniFile, iniCopy);
 
-            labelCompileStatus.Text = "Modifying zelda3.ini...";
+            labelCompileStatus.Text = "正在修改 zelda3.ini...";
             using (var modifiedFile = File.AppendText(iniFile))
             {
                 foreach (var line in File.ReadLines(iniCopy))
@@ -218,7 +218,7 @@ namespace Zelda_3_Launcher
 
         private void ExitBuild()
         {
-            progressCompile.Text = "Done";
+            progressCompile.Text = "完成";
             progressCompile.Visible = false;
             labelCompileStatus.Visible = false;
 
@@ -228,16 +228,16 @@ namespace Zelda_3_Launcher
 
         private void UpdateMainForm()
         {
-            this.build.Text = "Download";
+            this.build.Text = "下載";
             if (Directory.Exists(Program.repoDir))
             {
                 Repository repo = new(Program.repoDir);
 
                 var status = repo.RetrieveStatus();
 
-                if (repo.Head.TrackingDetails.BehindBy > 0) this.build.Text = "Update";
-                else if (status.IsDirty) this.build.Text = "Restore";
-                else this.build.Text = "Re-build";
+                if (repo.Head.TrackingDetails.BehindBy > 0) this.build.Text = "更新";
+                else if (status.IsDirty) this.build.Text = "還原";
+                else this.build.Text = "重新建置";
             }
             this.build.Enabled = true;
 
@@ -248,11 +248,11 @@ namespace Zelda_3_Launcher
 
                 if (File.Exists(Path.Combine(Program.repoDir, "zelda3.ini")))
                 {
-                    this.settings.Text = "Settings";
+                    this.settings.Text = "設定";
                 }
                 else
                 {
-                    this.settings.Text = "Restore INI";
+                    this.settings.Text = "還原INI檔";
                 }
             }
         }
@@ -287,7 +287,7 @@ namespace Zelda_3_Launcher
             this.build.Name = "build";
             this.build.Size = new System.Drawing.Size(175, 50);
             this.build.TabIndex = 1;
-            this.build.Text = "Download";
+            this.build.Text = "下載";
             this.build.UseVisualStyleBackColor = true;
             this.build.Click += new System.EventHandler(this.Build_Click);
             // 
@@ -299,7 +299,7 @@ namespace Zelda_3_Launcher
             this.launch.Name = "launch";
             this.launch.Size = new System.Drawing.Size(175, 50);
             this.launch.TabIndex = 0;
-            this.launch.Text = "Launch Zelda 3";
+            this.launch.Text = "啟動 眾神的三角神力";
             this.launch.UseVisualStyleBackColor = true;
             this.launch.Click += new System.EventHandler(this.Launch_click);
             // 
@@ -311,7 +311,7 @@ namespace Zelda_3_Launcher
             this.settings.Name = "settings";
             this.settings.Size = new System.Drawing.Size(175, 50);
             this.settings.TabIndex = 2;
-            this.settings.Text = "Settings";
+            this.settings.Text = "設定";
             this.settings.UseVisualStyleBackColor = true;
             this.settings.Click += new System.EventHandler(this.Settings_click);
             // 

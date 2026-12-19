@@ -27,7 +27,7 @@
             this.updateLabel.Name = "updateLabel";
             this.updateLabel.Size = new System.Drawing.Size(500, 15);
             this.updateLabel.TabIndex = 1;
-            this.updateLabel.Text = "Update Status";
+            this.updateLabel.Text = "更新狀態";
             this.updateLabel.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // ProgressForm

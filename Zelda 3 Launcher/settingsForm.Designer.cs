@@ -143,7 +143,7 @@
             this.general.Size = new System.Drawing.Size(381, 127);
             this.general.TabIndex = 5;
             this.general.TabStop = false;
-            this.general.Text = "General";
+            this.general.Text = "一般設定";
             // 
             // checkBoxExtend
             // 
@@ -152,8 +152,8 @@
             this.checkBoxExtend.Name = "checkBoxExtend";
             this.checkBoxExtend.Size = new System.Drawing.Size(72, 19);
             this.checkBoxExtend.TabIndex = 3;
-            this.checkBoxExtend.Text = "Extend Y";
-            this.toolTip1.SetToolTip(this.checkBoxExtend, "Displays 240 vertical lines rather than the default 224");
+                        this.checkBoxExtend.Text = "垂直解析度延伸";
+            this.toolTip1.SetToolTip(this.checkBoxExtend, "顯示 240 條垂直掃描線，而非預設的 224 條");
             this.checkBoxExtend.UseVisualStyleBackColor = true;
             // 
             // disableFrameDelay
@@ -163,9 +163,8 @@
             this.disableFrameDelay.Name = "disableFrameDelay";
             this.disableFrameDelay.Size = new System.Drawing.Size(132, 19);
             this.disableFrameDelay.TabIndex = 4;
-            this.disableFrameDelay.Text = "Disable Frame Delay";
-            this.toolTip1.SetToolTip(this.disableFrameDelay, "Disable the SDL_Delay that happens on each frame (Gives slightly better performan" +
-        "ce if your display is set to exactly 60Hz)");
+            this.disableFrameDelay.Text = "停用幀延遲";
+            this.toolTip1.SetToolTip(this.disableFrameDelay, "停用每幀執行的 SDL_Delay（若螢幕更新率精確設為 60Hz，可微幅提升效能）");
             this.disableFrameDelay.UseVisualStyleBackColor = true;
             // 
             // noVisualFixes
@@ -175,8 +174,8 @@
             this.noVisualFixes.Name = "noVisualFixes";
             this.noVisualFixes.Size = new System.Drawing.Size(105, 19);
             this.noVisualFixes.TabIndex = 5;
-            this.noVisualFixes.Text = "No Visual Fixes";
-            this.toolTip1.SetToolTip(this.noVisualFixes, "Avoid fixing some graphics glitches. If enabled, memory compare will not work.");
+            this.noVisualFixes.Text = "不修正視覺瑕疵";
+            this.toolTip1.SetToolTip(this.noVisualFixes, "保留原版的部分圖形瑕疵。若啟用此項，記憶體比對功能將無法運作。");
             this.noVisualFixes.UseVisualStyleBackColor = true;
             // 
             // unchangedSprites
@@ -186,8 +185,8 @@
             this.unchangedSprites.Name = "unchangedSprites";
             this.unchangedSprites.Size = new System.Drawing.Size(125, 19);
             this.unchangedSprites.TabIndex = 2;
-            this.unchangedSprites.Text = "Unchanged Sprites";
-            this.toolTip1.SetToolTip(this.unchangedSprites, "Avoid changing sprite spawn/die behavior. (Required for replay compatibility)");
+            this.unchangedSprites.Text = "保留原版精靈圖行為";
+            this.toolTip1.SetToolTip(this.unchangedSprites, "維持原版的精靈物件生成與消失機制。（確保重播檔案相容性的必要選項）");
             this.unchangedSprites.UseVisualStyleBackColor = true;
             // 
             // aspectRatio
@@ -201,9 +200,8 @@
             this.aspectRatio.Size = new System.Drawing.Size(369, 50);
             this.aspectRatio.TabIndex = 6;
             this.aspectRatio.TabStop = false;
-            this.aspectRatio.Text = "Aspect Ratio";
-            this.toolTip1.SetToolTip(this.aspectRatio, "This is the aspect ratio which the game will render. All aspect ratios other than" +
-        " Normal will result in black bars on the left and right in various scenarios.");
+                        this.aspectRatio.Text = "畫面比例";
+            this.toolTip1.SetToolTip(this.aspectRatio, "設定遊戲渲染的畫面長寬比。選擇「標準」以外的比例時，部分場景左右兩側會出現黑邊。");
             // 
             // steamdeck
             // 
@@ -213,7 +211,7 @@
             this.steamdeck.Size = new System.Drawing.Size(125, 19);
             this.steamdeck.TabIndex = 2;
             this.steamdeck.Text = "Steam Deck (16:10)";
-            this.toolTip1.SetToolTip(this.steamdeck, "Steam Deck\'s untraditional aspect ratio");
+            this.toolTip1.SetToolTip(this.steamdeck, "Steam Deck 掌機使用的 16:10 特殊寬螢幕比例");
             this.steamdeck.UseVisualStyleBackColor = true;
             // 
             // widescreen
@@ -223,8 +221,8 @@
             this.widescreen.Name = "widescreen";
             this.widescreen.Size = new System.Drawing.Size(118, 19);
             this.widescreen.TabIndex = 1;
-            this.widescreen.Text = "Widescreen (16:9)";
-            this.toolTip1.SetToolTip(this.widescreen, "Traditional widescreen screens");
+            this.widescreen.Text = "寬螢幕 (16:9)";
+            this.toolTip1.SetToolTip(this.widescreen, "一般常見的傳統寬螢幕比例");
             this.widescreen.UseVisualStyleBackColor = true;
             // 
             // normal
@@ -236,8 +234,8 @@
             this.normal.Size = new System.Drawing.Size(91, 19);
             this.normal.TabIndex = 0;
             this.normal.TabStop = true;
-            this.normal.Text = "Normal (4:3)";
-            this.toolTip1.SetToolTip(this.normal, "Original output of the SNES");
+            this.normal.Text = "標準 (4:3)";
+            this.toolTip1.SetToolTip(this.normal, "超級任天堂（SNES）原版畫面輸出比例");
             this.normal.UseVisualStyleBackColor = true;
             // 
             // performance
@@ -247,8 +245,8 @@
             this.performance.Name = "performance";
             this.performance.Size = new System.Drawing.Size(132, 19);
             this.performance.TabIndex = 1;
-            this.performance.Text = "Performance in Title";
-            this.toolTip1.SetToolTip(this.performance, "Show current performance in window title");
+            this.performance.Text = "標題列顯示效能";
+            this.toolTip1.SetToolTip(this.performance, "在視窗標題列即時顯示目前的執行效能（FPS）");
             this.performance.UseVisualStyleBackColor = true;
             // 
             // autosaveCheck
@@ -258,8 +256,8 @@
             this.autosaveCheck.Name = "autosaveCheck";
             this.autosaveCheck.Size = new System.Drawing.Size(75, 19);
             this.autosaveCheck.TabIndex = 0;
-            this.autosaveCheck.Text = "Autosave";
-            this.toolTip1.SetToolTip(this.autosaveCheck, "Automatically save state on quit and reload on start");
+            this.autosaveCheck.Text = "自動存檔";
+            this.toolTip1.SetToolTip(this.autosaveCheck, "關閉遊戲時自動建立即時存檔，下次啟動時自動載入");
             this.autosaveCheck.UseVisualStyleBackColor = true;
             // 
             // toolTip1
@@ -273,8 +271,8 @@
             this.radioFullscreenMode.Name = "radioFullscreenMode";
             this.radioFullscreenMode.Size = new System.Drawing.Size(78, 19);
             this.radioFullscreenMode.TabIndex = 2;
-            this.radioFullscreenMode.Text = "Fullscreen";
-            this.toolTip1.SetToolTip(this.radioFullscreenMode, "Game will launch in exclusive fullscreen mode");
+                        this.radioFullscreenMode.Text = "全螢幕";
+            this.toolTip1.SetToolTip(this.radioFullscreenMode, "遊戲將以獨佔全螢幕模式啟動");
             this.radioFullscreenMode.UseVisualStyleBackColor = true;
             // 
             // radioFullscreen
@@ -284,8 +282,8 @@
             this.radioFullscreen.Name = "radioFullscreen";
             this.radioFullscreen.Size = new System.Drawing.Size(135, 19);
             this.radioFullscreen.TabIndex = 1;
-            this.radioFullscreen.Text = "Borderless Fullscreen";
-            this.toolTip1.SetToolTip(this.radioFullscreen, "Game will launch in borderless fullscreen");
+            this.radioFullscreen.Text = "無邊框全螢幕";
+            this.toolTip1.SetToolTip(this.radioFullscreen, "遊戲將以無邊框全螢幕模式啟動");
             this.radioFullscreen.UseVisualStyleBackColor = true;
             // 
             // radioWindowed
@@ -297,9 +295,8 @@
             this.radioWindowed.Size = new System.Drawing.Size(82, 19);
             this.radioWindowed.TabIndex = 0;
             this.radioWindowed.TabStop = true;
-            this.radioWindowed.Text = "Windowed";
-            this.toolTip1.SetToolTip(this.radioWindowed, "The game will play within a window on the desktop at your selected aspect ratio a" +
-        "nd window scaling");
+            this.radioWindowed.Text = "視窗模式";
+            this.toolTip1.SetToolTip(this.radioWindowed, "遊戲將依照您設定的畫面比例與視窗縮放倍數，在桌面上以視窗方式執行");
             this.radioWindowed.UseVisualStyleBackColor = true;
             // 
             // height
@@ -329,8 +326,8 @@
             this.customSize.Name = "customSize";
             this.customSize.Size = new System.Drawing.Size(67, 19);
             this.customSize.TabIndex = 1;
-            this.customSize.Text = "Custom";
-            this.toolTip1.SetToolTip(this.customSize, "Set a custom aspect ratio");
+                        this.customSize.Text = "自訂";
+            this.toolTip1.SetToolTip(this.customSize, "設定自訂的視窗尺寸與長寬比");
             this.customSize.UseVisualStyleBackColor = true;
             // 
             // windowAuto
@@ -342,8 +339,8 @@
             this.windowAuto.Size = new System.Drawing.Size(51, 19);
             this.windowAuto.TabIndex = 0;
             this.windowAuto.TabStop = true;
-            this.windowAuto.Text = "Auto";
-            this.toolTip1.SetToolTip(this.windowAuto, "Automatically resize window to match selected aspect ratio");
+            this.windowAuto.Text = "自動";
+            this.toolTip1.SetToolTip(this.windowAuto, "自動調整視窗大小以符合所選的畫面比例");
             this.windowAuto.UseVisualStyleBackColor = true;
             this.windowAuto.CheckedChanged += new System.EventHandler(this.customSizeChange);
             // 
@@ -356,8 +353,8 @@
             this.checkPPU.Name = "checkPPU";
             this.checkPPU.Size = new System.Drawing.Size(136, 19);
             this.checkPPU.TabIndex = 2;
-            this.checkPPU.Text = "Optimized SNES PPU";
-            this.toolTip1.SetToolTip(this.checkPPU, "Use an optimized SNES PPU implementation (potentially buggy)");
+            this.checkPPU.Text = "最佳化 SNES PPU";
+            this.toolTip1.SetToolTip(this.checkPPU, "使用最佳化版本的 SNES PPU 渲染實作（可能存在部分錯誤）");
             this.checkPPU.UseVisualStyleBackColor = true;
             // 
             // numericWindowScale
@@ -371,7 +368,7 @@
             this.numericWindowScale.Name = "numericWindowScale";
             this.numericWindowScale.Size = new System.Drawing.Size(35, 23);
             this.numericWindowScale.TabIndex = 7;
-            this.toolTip1.SetToolTip(this.numericWindowScale, "1 = 100%\r\n2 = 200%\r\n3 = 300%\r\netc.");
+            this.toolTip1.SetToolTip(this.numericWindowScale, "1 = 100%\r\n2 = 200%\r\n3 = 300%\r\n依此類推");
             this.numericWindowScale.Value = new decimal(new int[] {
             3,
             0,
@@ -384,9 +381,9 @@
             this.labelScale.Name = "labelScale";
             this.labelScale.Size = new System.Drawing.Size(95, 23);
             this.labelScale.TabIndex = 4;
-            this.labelScale.Text = "Window Scaling:";
+            this.labelScale.Text = "視窗縮放倍數：";
             this.labelScale.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.toolTip1.SetToolTip(this.labelScale, "This sets the scaling of the game window when not fullscreen");
+            this.toolTip1.SetToolTip(this.labelScale, "設定非全螢幕模式下的遊戲視窗縮放倍數");
             // 
             // checkMode7
             // 
@@ -397,8 +394,8 @@
             this.checkMode7.Name = "checkMode7";
             this.checkMode7.Size = new System.Drawing.Size(118, 19);
             this.checkMode7.TabIndex = 5;
-            this.checkMode7.Text = "Enhanced Mode7";
-            this.toolTip1.SetToolTip(this.checkMode7, "Display the world map with higher resolution");
+                        this.checkMode7.Text = "強化 Mode7";
+            this.toolTip1.SetToolTip(this.checkMode7, "以更高的解析度顯示世界地圖");
             this.checkMode7.UseVisualStyleBackColor = true;
             // 
             // checkStretch
@@ -408,9 +405,8 @@
             this.checkStretch.Name = "checkStretch";
             this.checkStretch.Size = new System.Drawing.Size(63, 19);
             this.checkStretch.TabIndex = 6;
-            this.checkStretch.Text = "Stretch";
-            this.toolTip1.SetToolTip(this.checkStretch, "Stretches the graphics to take up the entire window/screen regardless of aspect r" +
-        "atio.");
+            this.checkStretch.Text = "畫面拉伸";
+            this.toolTip1.SetToolTip(this.checkStretch, "忽略畫面比例，將影像拉伸以填滿整個視窗或螢幕。");
             this.checkStretch.UseVisualStyleBackColor = true;
             // 
             // checkSpriteLimit
@@ -422,8 +418,8 @@
             this.checkSpriteLimit.Name = "checkSpriteLimit";
             this.checkSpriteLimit.Size = new System.Drawing.Size(105, 19);
             this.checkSpriteLimit.TabIndex = 3;
-            this.checkSpriteLimit.Text = "No Sprite Limit";
-            this.toolTip1.SetToolTip(this.checkSpriteLimit, "Remove the sprite limit per scan line");
+            this.checkSpriteLimit.Text = "無精靈數量上限";
+            this.toolTip1.SetToolTip(this.checkSpriteLimit, "移除每條水平掃描線的精靈物件數量限制（可消除閃爍）");
             this.checkSpriteLimit.UseVisualStyleBackColor = true;
             // 
             // checkLinearFiltering
@@ -433,8 +429,8 @@
             this.checkLinearFiltering.Name = "checkLinearFiltering";
             this.checkLinearFiltering.Size = new System.Drawing.Size(104, 19);
             this.checkLinearFiltering.TabIndex = 4;
-            this.checkLinearFiltering.Text = "Linear Filtering";
-            this.toolTip1.SetToolTip(this.checkLinearFiltering, "Use linear filter. Softens image and results in less crisp pixels.");
+            this.checkLinearFiltering.Text = "線性過濾";
+            this.toolTip1.SetToolTip(this.checkLinearFiltering, "啟用線性濾鏡。會柔化影像邊緣，使像素感較不銳利。");
             this.checkLinearFiltering.UseVisualStyleBackColor = true;
             // 
             // buttonOpenShader
@@ -446,7 +442,7 @@
             this.buttonOpenShader.Size = new System.Drawing.Size(26, 25);
             this.buttonOpenShader.TabIndex = 13;
             this.buttonOpenShader.Text = "...";
-            this.toolTip1.SetToolTip(this.buttonOpenShader, "Opens a dialog for selecting your GLSL shader file.");
+            this.toolTip1.SetToolTip(this.buttonOpenShader, "開啟對話框以選擇您的 GLSL 著色器檔案。");
             this.buttonOpenShader.UseVisualStyleBackColor = true;
             this.buttonOpenShader.Click += new System.EventHandler(this.buttonOpenShader_Click);
             // 
@@ -456,7 +452,7 @@
             this.textBoxGLSLShader.Name = "textBoxGLSLShader";
             this.textBoxGLSLShader.Size = new System.Drawing.Size(336, 23);
             this.textBoxGLSLShader.TabIndex = 12;
-            this.toolTip1.SetToolTip(this.textBoxGLSLShader, "The path where your .glsl or .slslp file is located");
+            this.toolTip1.SetToolTip(this.textBoxGLSLShader, "您的 .glsl 或 .glslp 檔案所在路徑");
             // 
             // buttonOpenSprites
             // 
@@ -466,8 +462,8 @@
             this.buttonOpenSprites.Name = "buttonOpenSprites";
             this.buttonOpenSprites.Size = new System.Drawing.Size(26, 25);
             this.buttonOpenSprites.TabIndex = 10;
-            this.buttonOpenSprites.Text = "...";
-            this.toolTip1.SetToolTip(this.buttonOpenSprites, "Opens a dialog for selecting your ZSPR custom sprite file.");
+                        this.buttonOpenSprites.Text = "...";
+            this.toolTip1.SetToolTip(this.buttonOpenSprites, "開啟對話框以選擇您的 ZSPR 自訂精靈外觀檔案。");
             this.buttonOpenSprites.UseVisualStyleBackColor = true;
             this.buttonOpenSprites.Click += new System.EventHandler(this.buttonOpenSprites_Click);
             // 
@@ -477,7 +473,7 @@
             this.textBoxCustomLink.Name = "textBoxCustomLink";
             this.textBoxCustomLink.Size = new System.Drawing.Size(336, 23);
             this.textBoxCustomLink.TabIndex = 9;
-            this.toolTip1.SetToolTip(this.textBoxCustomLink, "The path where your .zspr file is located");
+            this.toolTip1.SetToolTip(this.textBoxCustomLink, "您的 .zspr 檔案所在路徑");
             // 
             // checkBoxCustomLinkSprites
             // 
@@ -486,8 +482,8 @@
             this.checkBoxCustomLinkSprites.Name = "checkBoxCustomLinkSprites";
             this.checkBoxCustomLinkSprites.Size = new System.Drawing.Size(131, 19);
             this.checkBoxCustomLinkSprites.TabIndex = 0;
-            this.checkBoxCustomLinkSprites.Text = "Custom Link Sprites";
-            this.toolTip1.SetToolTip(this.checkBoxCustomLinkSprites, "Enables custom ZSPR Link sprites");
+            this.checkBoxCustomLinkSprites.Text = "自訂林克外觀";
+            this.toolTip1.SetToolTip(this.checkBoxCustomLinkSprites, "啟用自訂的 ZSPR 林克精靈外觀");
             this.checkBoxCustomLinkSprites.UseVisualStyleBackColor = true;
             this.checkBoxCustomLinkSprites.CheckedChanged += new System.EventHandler(this.checkBoxCustomLinkSprites_CheckedChanged);
             // 
@@ -498,9 +494,8 @@
             this.checkBoxShader.Name = "checkBoxShader";
             this.checkBoxShader.Size = new System.Drawing.Size(113, 19);
             this.checkBoxShader.TabIndex = 17;
-            this.checkBoxShader.Text = "Use GLSL Shader";
-            this.toolTip1.SetToolTip(this.checkBoxShader, "This will enable the use of GLSL shaders.\r\n\r\nThis is only supported by the OpenGL" +
-        " renderer.");
+            this.checkBoxShader.Text = "使用 GLSL 著色器";
+            this.toolTip1.SetToolTip(this.checkBoxShader, "啟用 GLSL 著色器功能。\r\n\r\n僅支援 OpenGL 渲染器。");
             this.checkBoxShader.UseVisualStyleBackColor = true;
             this.checkBoxShader.CheckedChanged += new System.EventHandler(this.checkBoxShader_CheckedChanged);
             // 
@@ -513,8 +508,8 @@
             this.checkBoxEnableAudio.Name = "checkBoxEnableAudio";
             this.checkBoxEnableAudio.Size = new System.Drawing.Size(96, 19);
             this.checkBoxEnableAudio.TabIndex = 7;
-            this.checkBoxEnableAudio.Text = "Enable Audio";
-            this.toolTip1.SetToolTip(this.checkBoxEnableAudio, "Enable audio output by the game");
+            this.checkBoxEnableAudio.Text = "啟用音效";
+            this.toolTip1.SetToolTip(this.checkBoxEnableAudio, "開啟遊戲音效輸出");
             this.checkBoxEnableAudio.UseVisualStyleBackColor = true;
             this.checkBoxEnableAudio.CheckedChanged += new System.EventHandler(this.checkBoxEnableAudio_CheckedChanged);
             // 
@@ -525,8 +520,8 @@
             this.labelAudioFrequency.Name = "labelAudioFrequency";
             this.labelAudioFrequency.Size = new System.Drawing.Size(100, 15);
             this.labelAudioFrequency.TabIndex = 1;
-            this.labelAudioFrequency.Text = "Audio Frequency:";
-            this.toolTip1.SetToolTip(this.labelAudioFrequency, "DSP frequency in samples per second");
+            this.labelAudioFrequency.Text = "音訊取樣率：";
+            this.toolTip1.SetToolTip(this.labelAudioFrequency, "DSP 音訊取樣頻率（每秒取樣數）");
             // 
             // labelAudioSamples
             // 
@@ -535,8 +530,8 @@
             this.labelAudioSamples.Name = "labelAudioSamples";
             this.labelAudioSamples.Size = new System.Drawing.Size(89, 15);
             this.labelAudioSamples.TabIndex = 2;
-            this.labelAudioSamples.Text = "Audio Samples:";
-            this.toolTip1.SetToolTip(this.labelAudioSamples, "Audio buffer size in samples");
+            this.labelAudioSamples.Text = "音訊緩衝樣本：";
+            this.toolTip1.SetToolTip(this.labelAudioSamples, "音訊緩衝區大小（以樣本數計算）");
             // 
             // checkBoxQuickSwitch
             // 
@@ -545,7 +540,7 @@
             this.checkBoxQuickSwitch.Name = "checkBoxQuickSwitch";
             this.checkBoxQuickSwitch.Size = new System.Drawing.Size(157, 19);
             this.checkBoxQuickSwitch.TabIndex = 0;
-            this.checkBoxQuickSwitch.Text = "Advanced Item Selection";
+            this.checkBoxQuickSwitch.Text = "進階道具選擇";
             this.toolTip1.SetToolTip(this.checkBoxQuickSwitch, resources.GetString("checkBoxQuickSwitch.ToolTip"));
             this.checkBoxQuickSwitch.UseVisualStyleBackColor = true;
             this.checkBoxQuickSwitch.CheckedChanged += new System.EventHandler(this.checkBoxQuickSwitch_CheckedChanged);
@@ -557,8 +552,8 @@
             this.checkBoxLRLimit.Name = "checkBoxLRLimit";
             this.checkBoxLRLimit.Size = new System.Drawing.Size(192, 19);
             this.checkBoxLRLimit.TabIndex = 1;
-            this.checkBoxLRLimit.Text = "Limit L/R Switch to First 4 Items";
-            this.toolTip1.SetToolTip(this.checkBoxLRLimit, "Limit the items you will cycle through to just the first four items");
+                        this.checkBoxLRLimit.Text = "限制 L/R 僅切換前四項道具";
+            this.toolTip1.SetToolTip(this.checkBoxLRLimit, "將 L/R 鍵快速輪替的範圍限制在道具欄的前四個項目");
             this.checkBoxLRLimit.UseVisualStyleBackColor = true;
             // 
             // checkBoxDashTurning
@@ -568,8 +563,8 @@
             this.checkBoxDashTurning.Name = "checkBoxDashTurning";
             this.checkBoxDashTurning.Size = new System.Drawing.Size(179, 19);
             this.checkBoxDashTurning.TabIndex = 2;
-            this.checkBoxDashTurning.Text = "Allow Turning While Dashing";
-            this.toolTip1.SetToolTip(this.checkBoxDashTurning, "Allows you to turn when dashing");
+            this.checkBoxDashTurning.Text = "衝刺時允許轉向";
+            this.toolTip1.SetToolTip(this.checkBoxDashTurning, "允許角色在衝刺過程中改變方向");
             this.checkBoxDashTurning.UseVisualStyleBackColor = true;
             // 
             // checkBoxMirrorDark
@@ -579,8 +574,8 @@
             this.checkBoxMirrorDark.Name = "checkBoxMirrorDark";
             this.checkBoxMirrorDark.Size = new System.Drawing.Size(185, 19);
             this.checkBoxMirrorDark.TabIndex = 3;
-            this.checkBoxMirrorDark.Text = "Mirror Teleports to Dark World";
-            this.toolTip1.SetToolTip(this.checkBoxMirrorDark, "Magic Mirror works in both directions");
+            this.checkBoxMirrorDark.Text = "魔鏡可雙向傳送至黑暗世界";
+            this.toolTip1.SetToolTip(this.checkBoxMirrorDark, "魔法鏡可雙向使用，無論身處光明或黑暗世界皆可來回傳送");
             this.checkBoxMirrorDark.UseVisualStyleBackColor = true;
             // 
             // checkBoxSwordItems
@@ -590,8 +585,8 @@
             this.checkBoxSwordItems.Name = "checkBoxSwordItems";
             this.checkBoxSwordItems.Size = new System.Drawing.Size(148, 19);
             this.checkBoxSwordItems.TabIndex = 4;
-            this.checkBoxSwordItems.Text = "Collect Items w/ Sword";
-            this.toolTip1.SetToolTip(this.checkBoxSwordItems, "You can collect items with your sword from a distance");
+            this.checkBoxSwordItems.Text = "揮劍收集物品";
+            this.toolTip1.SetToolTip(this.checkBoxSwordItems, "可從遠處揮劍取得紅心、盧比等掉落物品");
             this.checkBoxSwordItems.UseVisualStyleBackColor = true;
             // 
             // checkBoxSwordPots
@@ -601,8 +596,8 @@
             this.checkBoxSwordPots.Name = "checkBoxSwordPots";
             this.checkBoxSwordPots.Size = new System.Drawing.Size(134, 19);
             this.checkBoxSwordPots.TabIndex = 5;
-            this.checkBoxSwordPots.Text = "Break Pots w/ Sword";
-            this.toolTip1.SetToolTip(this.checkBoxSwordPots, "You can break pots if you have a L2 or higher sword");
+            this.checkBoxSwordPots.Text = "揮劍打破陶罐";
+            this.toolTip1.SetToolTip(this.checkBoxSwordPots, "持有 Lv2（大師之劍）或以上等級的劍時，可直接揮劍打破陶罐");
             this.checkBoxSwordPots.UseVisualStyleBackColor = true;
             // 
             // checkBoxHeartBeep
@@ -612,8 +607,8 @@
             this.checkBoxHeartBeep.Name = "checkBoxHeartBeep";
             this.checkBoxHeartBeep.Size = new System.Drawing.Size(150, 19);
             this.checkBoxHeartBeep.TabIndex = 6;
-            this.checkBoxHeartBeep.Text = "Disable Low Heart Beep";
-            this.toolTip1.SetToolTip(this.checkBoxHeartBeep, "Disables the beeping when you are low health");
+            this.checkBoxHeartBeep.Text = "關閉低血量提示音";
+            this.toolTip1.SetToolTip(this.checkBoxHeartBeep, "停用血量過低時發出的警告嗶嗶聲");
             this.checkBoxHeartBeep.UseVisualStyleBackColor = true;
             // 
             // checkBoxIntroSkip
@@ -623,8 +618,8 @@
             this.checkBoxIntroSkip.Name = "checkBoxIntroSkip";
             this.checkBoxIntroSkip.Size = new System.Drawing.Size(142, 19);
             this.checkBoxIntroSkip.TabIndex = 7;
-            this.checkBoxIntroSkip.Text = "Skip Intro w/ Keypress";
-            this.toolTip1.SetToolTip(this.checkBoxIntroSkip, "Allows you to skip the intro by pressing a key");
+            this.checkBoxIntroSkip.Text = "按鍵跳過開場動畫";
+            this.toolTip1.SetToolTip(this.checkBoxIntroSkip, "允許按下任意鍵跳過開頭的三角神力動畫");
             this.checkBoxIntroSkip.UseVisualStyleBackColor = true;
             // 
             // checkBoxMaxResources
@@ -634,9 +629,8 @@
             this.checkBoxMaxResources.Name = "checkBoxMaxResources";
             this.checkBoxMaxResources.Size = new System.Drawing.Size(150, 19);
             this.checkBoxMaxResources.TabIndex = 8;
-            this.checkBoxMaxResources.Text = "Indicate Max Resources";
-            this.toolTip1.SetToolTip(this.checkBoxMaxResources, "Values will appear as yellow/orange when you have max resources (rupees, arrows, " +
-        "bombs)");
+            this.checkBoxMaxResources.Text = "資源達上限時變色提示";
+            this.toolTip1.SetToolTip(this.checkBoxMaxResources, "當資源（盧比、箭矢、炸彈）達到持有上限時，數字會顯示為黃／橘色");
             this.checkBoxMaxResources.UseVisualStyleBackColor = true;
             // 
             // checkBoxMoreBombs
@@ -646,8 +640,8 @@
             this.checkBoxMoreBombs.Name = "checkBoxMoreBombs";
             this.checkBoxMoreBombs.Size = new System.Drawing.Size(130, 19);
             this.checkBoxMoreBombs.TabIndex = 9;
-            this.checkBoxMoreBombs.Text = "More Active Bombs";
-            this.toolTip1.SetToolTip(this.checkBoxMoreBombs, "Can have 4 active bombs instead of 2");
+            this.checkBoxMoreBombs.Text = "炸彈上限增至四顆";
+            this.toolTip1.SetToolTip(this.checkBoxMoreBombs, "畫面上同時可放置的炸彈數量從 2 顆增加為 4 顆");
             this.checkBoxMoreBombs.UseVisualStyleBackColor = true;
             // 
             // checkBoxLargerWallet
@@ -657,8 +651,8 @@
             this.checkBoxLargerWallet.Name = "checkBoxLargerWallet";
             this.checkBoxLargerWallet.Size = new System.Drawing.Size(95, 19);
             this.checkBoxLargerWallet.TabIndex = 10;
-            this.checkBoxLargerWallet.Text = "Larger Wallet";
-            this.toolTip1.SetToolTip(this.checkBoxLargerWallet, "Can carry 9999 rupees");
+                        this.checkBoxLargerWallet.Text = "大容量錢包";
+            this.toolTip1.SetToolTip(this.checkBoxLargerWallet, "盧比攜帶上限提升至 9999");
             this.checkBoxLargerWallet.UseVisualStyleBackColor = true;
             // 
             // checkBoxMiscFixes
@@ -668,8 +662,8 @@
             this.checkBoxMiscFixes.Name = "checkBoxMiscFixes";
             this.checkBoxMiscFixes.Size = new System.Drawing.Size(165, 19);
             this.checkBoxMiscFixes.TabIndex = 11;
-            this.checkBoxMiscFixes.Text = "Miscellaneous Minor Fixes";
-            this.toolTip1.SetToolTip(this.checkBoxMiscFixes, "Miscellaneous bug fixes");
+            this.checkBoxMiscFixes.Text = "細微錯誤修正";
+            this.toolTip1.SetToolTip(this.checkBoxMiscFixes, "修正原版遊戲中的各項雜項小錯誤");
             this.checkBoxMiscFixes.UseVisualStyleBackColor = true;
             // 
             // checkBoxMajorFixes
@@ -679,8 +673,8 @@
             this.checkBoxMajorFixes.Name = "checkBoxMajorFixes";
             this.checkBoxMajorFixes.Size = new System.Drawing.Size(165, 19);
             this.checkBoxMajorFixes.TabIndex = 12;
-            this.checkBoxMajorFixes.Text = "Game Changing Bug Fixes";
-            this.toolTip1.SetToolTip(this.checkBoxMajorFixes, "Some bug fixes that are significant enough to impact game behavior");
+            this.checkBoxMajorFixes.Text = "影響玩法之錯誤修正";
+            this.toolTip1.SetToolTip(this.checkBoxMajorFixes, "修正部分足以改變原版遊戲機制的重要錯誤");
             this.checkBoxMajorFixes.UseVisualStyleBackColor = true;
             // 
             // checkBoxCancelBird
@@ -690,8 +684,8 @@
             this.checkBoxCancelBird.Name = "checkBoxCancelBird";
             this.checkBoxCancelBird.Size = new System.Drawing.Size(86, 19);
             this.checkBoxCancelBird.TabIndex = 13;
-            this.checkBoxCancelBird.Text = "Cancel Bird";
-            this.toolTip1.SetToolTip(this.checkBoxCancelBird, "Allows you to cancel bird travel by hitting the X button");
+            this.checkBoxCancelBird.Text = "取消飛鳥傳送";
+            this.toolTip1.SetToolTip(this.checkBoxCancelBird, "允許在召喚飛鳥傳送時按下 X 鍵取消");
             this.checkBoxCancelBird.UseVisualStyleBackColor = true;
             // 
             // groupBoxMSUSettings
@@ -709,8 +703,8 @@
             this.groupBoxMSUSettings.Size = new System.Drawing.Size(190, 145);
             this.groupBoxMSUSettings.TabIndex = 4;
             this.groupBoxMSUSettings.TabStop = false;
-            this.groupBoxMSUSettings.Text = "MSU Settings";
-            this.toolTip1.SetToolTip(this.groupBoxMSUSettings, "Settings specifically for MSU");
+            this.groupBoxMSUSettings.Text = "MSU 音軌設定";
+            this.toolTip1.SetToolTip(this.groupBoxMSUSettings, "MSU 高音質音軌專屬設定");
             // 
             // comboBoxMSU
             // 
@@ -726,7 +720,7 @@
             this.comboBoxMSU.Size = new System.Drawing.Size(99, 23);
             this.comboBoxMSU.TabIndex = 2;
             this.comboBoxMSU.Text = "MSU";
-            this.toolTip1.SetToolTip(this.comboBoxMSU, "Select the version of MSU you wish to use");
+            this.toolTip1.SetToolTip(this.comboBoxMSU, "選擇您要使用的 MSU 音軌版本");
             // 
             // textBoxMSUDirectory
             // 
@@ -734,7 +728,7 @@
             this.textBoxMSUDirectory.Name = "textBoxMSUDirectory";
             this.textBoxMSUDirectory.Size = new System.Drawing.Size(146, 23);
             this.textBoxMSUDirectory.TabIndex = 3;
-            this.toolTip1.SetToolTip(this.textBoxMSUDirectory, "MSU directory path");
+            this.toolTip1.SetToolTip(this.textBoxMSUDirectory, "MSU 音軌資料夾路徑");
             // 
             // labelMSUVersion
             // 
@@ -743,7 +737,7 @@
             this.labelMSUVersion.Name = "labelMSUVersion";
             this.labelMSUVersion.Size = new System.Drawing.Size(73, 15);
             this.labelMSUVersion.TabIndex = 7;
-            this.labelMSUVersion.Text = "MSU Version";
+            this.labelMSUVersion.Text = "MSU 版本：";
             // 
             // labelMSUDirectory
             // 
@@ -752,8 +746,8 @@
             this.labelMSUDirectory.Name = "labelMSUDirectory";
             this.labelMSUDirectory.Size = new System.Drawing.Size(86, 15);
             this.labelMSUDirectory.TabIndex = 8;
-            this.labelMSUDirectory.Text = "MSU Directory:";
-            this.toolTip1.SetToolTip(this.labelMSUDirectory, "Directory where MSU files are located");
+                        this.labelMSUDirectory.Text = "MSU 資料夾：";
+            this.toolTip1.SetToolTip(this.labelMSUDirectory, "MSU 音軌檔案所在的資料夾路徑");
             // 
             // numericMSUVolume
             // 
@@ -761,7 +755,7 @@
             this.numericMSUVolume.Name = "numericMSUVolume";
             this.numericMSUVolume.Size = new System.Drawing.Size(42, 23);
             this.numericMSUVolume.TabIndex = 1;
-            this.toolTip1.SetToolTip(this.numericMSUVolume, "Volume of MSU output (0-100)");
+            this.toolTip1.SetToolTip(this.numericMSUVolume, "MSU 音軌輸出音量（0–100）");
             this.numericMSUVolume.Value = new decimal(new int[] {
             100,
             0,
@@ -775,8 +769,8 @@
             this.checkBoxResumeMSU.Name = "checkBoxResumeMSU";
             this.checkBoxResumeMSU.Size = new System.Drawing.Size(96, 19);
             this.checkBoxResumeMSU.TabIndex = 0;
-            this.checkBoxResumeMSU.Text = "Resume MSU";
-            this.toolTip1.SetToolTip(this.checkBoxResumeMSU, "Resume MSU music from the same point in the track when returning to an area");
+            this.checkBoxResumeMSU.Text = "續播 MSU 音軌";
+            this.toolTip1.SetToolTip(this.checkBoxResumeMSU, "返回先前的區域時，從上次中斷處繼續播放 MSU 背景音樂，而非從頭播放");
             this.checkBoxResumeMSU.UseVisualStyleBackColor = true;
             // 
             // labelMSUVolume
@@ -786,8 +780,8 @@
             this.labelMSUVolume.Name = "labelMSUVolume";
             this.labelMSUVolume.Size = new System.Drawing.Size(78, 15);
             this.labelMSUVolume.TabIndex = 8;
-            this.labelMSUVolume.Text = "MSU Volume:";
-            this.toolTip1.SetToolTip(this.labelMSUVolume, "Volume of MSU output (0-100)");
+            this.labelMSUVolume.Text = "MSU 音量：";
+            this.toolTip1.SetToolTip(this.labelMSUVolume, "MSU 音軌輸出音量（0–100）");
             // 
             // buttonMSUDirectory
             // 
@@ -798,7 +792,7 @@
             this.buttonMSUDirectory.Size = new System.Drawing.Size(26, 25);
             this.buttonMSUDirectory.TabIndex = 4;
             this.buttonMSUDirectory.Text = "...";
-            this.toolTip1.SetToolTip(this.buttonMSUDirectory, "Open dialog to select MSU directory");
+            this.toolTip1.SetToolTip(this.buttonMSUDirectory, "開啟對話框以選擇 MSU 音軌資料夾");
             this.buttonMSUDirectory.UseVisualStyleBackColor = true;
             this.buttonMSUDirectory.Click += new System.EventHandler(this.buttonMSUDirectory_Click);
             // 
@@ -815,7 +809,7 @@
             this.comboBoxSamples.Name = "comboBoxSamples";
             this.comboBoxSamples.Size = new System.Drawing.Size(55, 23);
             this.comboBoxSamples.TabIndex = 2;
-            this.toolTip1.SetToolTip(this.comboBoxSamples, "Audio buffer size in samples");
+            this.toolTip1.SetToolTip(this.comboBoxSamples, "音訊緩衝區大小（以樣本數計算）");
             // 
             // comboBoxFrequency
             // 
@@ -831,7 +825,7 @@
             this.comboBoxFrequency.Name = "comboBoxFrequency";
             this.comboBoxFrequency.Size = new System.Drawing.Size(55, 23);
             this.comboBoxFrequency.TabIndex = 1;
-            this.toolTip1.SetToolTip(this.comboBoxFrequency, "DSP frequency in samples per second");
+            this.toolTip1.SetToolTip(this.comboBoxFrequency, "DSP 音訊取樣頻率（每秒取樣數）");
             // 
             // checkBoxEnableMSU
             // 
@@ -840,7 +834,7 @@
             this.checkBoxEnableMSU.Name = "checkBoxEnableMSU";
             this.checkBoxEnableMSU.Size = new System.Drawing.Size(89, 19);
             this.checkBoxEnableMSU.TabIndex = 3;
-            this.checkBoxEnableMSU.Text = "Enable MSU";
+            this.checkBoxEnableMSU.Text = "啟用 MSU";
             this.toolTip1.SetToolTip(this.checkBoxEnableMSU, resources.GetString("checkBoxEnableMSU.ToolTip"));
             this.checkBoxEnableMSU.UseVisualStyleBackColor = true;
             this.checkBoxEnableMSU.CheckedChanged += new System.EventHandler(this.checkBoxEnableMSU_CheckedChanged);
@@ -854,9 +848,8 @@
             this.radioButtonStereo.Size = new System.Drawing.Size(58, 19);
             this.radioButtonStereo.TabIndex = 1;
             this.radioButtonStereo.TabStop = true;
-            this.radioButtonStereo.Text = "Stereo";
-            this.toolTip1.SetToolTip(this.radioButtonStereo, "Outputs audio to the left or right speakers based where the sound is generated on" +
-        " screen");
+                        this.radioButtonStereo.Text = "立體聲";
+            this.toolTip1.SetToolTip(this.radioButtonStereo, "依據畫面上聲音發生的位置，分別從左聲道或右聲道輸出音效");
             this.radioButtonStereo.UseVisualStyleBackColor = true;
             // 
             // radioButtonMono
@@ -866,8 +859,8 @@
             this.radioButtonMono.Name = "radioButtonMono";
             this.radioButtonMono.Size = new System.Drawing.Size(57, 19);
             this.radioButtonMono.TabIndex = 0;
-            this.radioButtonMono.Text = "Mono";
-            this.toolTip1.SetToolTip(this.radioButtonMono, "Uniform audio output across all speakers");
+            this.radioButtonMono.Text = "單聲道";
+            this.toolTip1.SetToolTip(this.radioButtonMono, "所有喇叭均輸出相同的混合音效");
             this.radioButtonMono.UseVisualStyleBackColor = true;
             // 
             // buttonReset
@@ -876,8 +869,8 @@
             this.buttonReset.Name = "buttonReset";
             this.buttonReset.Size = new System.Drawing.Size(202, 35);
             this.buttonReset.TabIndex = 3;
-            this.buttonReset.Text = "Reset";
-            this.toolTip1.SetToolTip(this.buttonReset, "Reset all settings to their default values");
+            this.buttonReset.Text = "重設";
+            this.toolTip1.SetToolTip(this.buttonReset, "將所有設定恢復為預設值");
             this.buttonReset.UseVisualStyleBackColor = true;
             this.buttonReset.Click += new System.EventHandler(this.buttonReset_Click);
             // 
@@ -887,8 +880,8 @@
             this.buttonSave.Name = "buttonSave";
             this.buttonSave.Size = new System.Drawing.Size(202, 35);
             this.buttonSave.TabIndex = 2;
-            this.buttonSave.Text = "Save";
-            this.toolTip1.SetToolTip(this.buttonSave, "Save current settings and close window");
+            this.buttonSave.Text = "儲存";
+            this.toolTip1.SetToolTip(this.buttonSave, "儲存目前設定並關閉視窗");
             this.buttonSave.UseVisualStyleBackColor = true;
             this.buttonSave.Click += new System.EventHandler(this.buttonSave_Click);
             // 
@@ -898,8 +891,8 @@
             this.buttonCancel.Name = "buttonCancel";
             this.buttonCancel.Size = new System.Drawing.Size(202, 35);
             this.buttonCancel.TabIndex = 1;
-            this.buttonCancel.Text = "Cancel";
-            this.toolTip1.SetToolTip(this.buttonCancel, "Close window without saving any settings");
+            this.buttonCancel.Text = "取消";
+            this.toolTip1.SetToolTip(this.buttonCancel, "不儲存任何變更並關閉視窗");
             this.buttonCancel.UseVisualStyleBackColor = true;
             this.buttonCancel.Click += new System.EventHandler(this.buttonCancel_Click);
             // 
@@ -910,9 +903,8 @@
             this.labelRenderMethod.Name = "labelRenderMethod";
             this.labelRenderMethod.Size = new System.Drawing.Size(92, 15);
             this.labelRenderMethod.TabIndex = 11;
-            this.labelRenderMethod.Text = "Render Method:";
-            this.toolTip1.SetToolTip(this.labelRenderMethod, "Rendering software used. SDL-software rendering may give better performance on Ra" +
-        "spberry Pi");
+            this.labelRenderMethod.Text = "渲染方式：";
+            this.toolTip1.SetToolTip(this.labelRenderMethod, "設定遊戲使用的圖形渲染器。在 Raspberry Pi 上使用 SDL-Software 可能會有較佳效能");
             // 
             // comboRenderMethod
             // 
@@ -927,8 +919,7 @@
             this.comboRenderMethod.Name = "comboRenderMethod";
             this.comboRenderMethod.Size = new System.Drawing.Size(129, 23);
             this.comboRenderMethod.TabIndex = 8;
-            this.toolTip1.SetToolTip(this.comboRenderMethod, "Rendering software used. SDL-software rendering may give better performance on Ra" +
-        "spberry Pi");
+            this.toolTip1.SetToolTip(this.comboRenderMethod, "設定遊戲使用的圖形渲染器。在 Raspberry Pi 上使用 SDL-Software 可能會有較佳效能");
             // 
             // linkLabelCustomSprites
             // 
@@ -938,8 +929,8 @@
             this.linkLabelCustomSprites.Size = new System.Drawing.Size(144, 15);
             this.linkLabelCustomSprites.TabIndex = 11;
             this.linkLabelCustomSprites.TabStop = true;
-            this.linkLabelCustomSprites.Text = "Custom Sprite Downloads";
-            this.toolTip1.SetToolTip(this.linkLabelCustomSprites, "Click here for some custom sprites you can download");
+            this.linkLabelCustomSprites.Text = "下載自訂外觀資源";
+            this.toolTip1.SetToolTip(this.linkLabelCustomSprites, "點擊此處前往下載可套用的自訂角色精靈外觀");
             this.linkLabelCustomSprites.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabelCustomSprites_LinkClicked);
             // 
             // buttonKeymapping
@@ -948,8 +939,8 @@
             this.buttonKeymapping.Name = "buttonKeymapping";
             this.buttonKeymapping.Size = new System.Drawing.Size(202, 35);
             this.buttonKeymapping.TabIndex = 0;
-            this.buttonKeymapping.Text = "Keymapping";
-            this.toolTip1.SetToolTip(this.buttonKeymapping, "Open a new settings menu exclusively for configuring keymappings for the game");
+            this.buttonKeymapping.Text = "按鍵設定";
+            this.toolTip1.SetToolTip(this.buttonKeymapping, "開啟專屬設定視窗以自訂遊戲操作按鍵與快速鍵");
             this.buttonKeymapping.UseVisualStyleBackColor = true;
             this.buttonKeymapping.Click += new System.EventHandler(this.buttonKeymapping_Click);
             // 
@@ -962,30 +953,30 @@
             this.linkLabelMinorFixes.TabIndex = 9;
             this.linkLabelMinorFixes.TabStop = true;
             this.linkLabelMinorFixes.Text = "?";
-            this.toolTip1.SetToolTip(this.linkLabelMinorFixes, "This webpage will list the specific fixes");
+            this.toolTip1.SetToolTip(this.linkLabelMinorFixes, "點擊開啟網頁查看詳細的錯誤修正清單");
             this.linkLabelMinorFixes.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabelMinorFixes_LinkClicked);
             // 
             // comboBoxLanguage
             // 
             this.comboBoxLanguage.FormattingEnabled = true;
             this.comboBoxLanguage.Items.AddRange(new object[] {
-            "Dutch",
-            "English (EU)",
-            "English (Redux)",
-            "English (US)",
-            "French (CA)",
-            "French (EU)",
-            "German",
-            "Polish",
-            "Portuguese",
-            "Spanish",
-            "Swedish"});
+            "荷蘭文",
+            "英文 (歐版)",
+            "英文 (Redux 修正版)",
+            "英文 (美版)",
+            "法文 (加拿大)",
+            "法文 (歐版)",
+            "德文",
+            "波蘭文",
+            "葡萄牙文",
+            "西班牙文",
+            "瑞典文"});
             this.comboBoxLanguage.Location = new System.Drawing.Point(76, 421);
             this.comboBoxLanguage.Name = "comboBoxLanguage";
             this.comboBoxLanguage.Size = new System.Drawing.Size(138, 23);
             this.comboBoxLanguage.Sorted = true;
             this.comboBoxLanguage.TabIndex = 10;
-            this.toolTip1.SetToolTip(this.comboBoxLanguage, "Select the language you would like to use.");
+            this.toolTip1.SetToolTip(this.comboBoxLanguage, "選擇您要使用的遊戲語言版本。");
             this.comboBoxLanguage.SelectedIndexChanged += new System.EventHandler(this.comboBoxLanguage_Select);
             // 
             // graphics
@@ -1015,7 +1006,7 @@
             this.graphics.Size = new System.Drawing.Size(381, 317);
             this.graphics.TabIndex = 6;
             this.graphics.TabStop = false;
-            this.graphics.Text = "Graphics";
+                        this.graphics.Text = "繪圖設定";
             // 
             // checkBoxDimFlashing
             // 
@@ -1024,7 +1015,7 @@
             this.checkBoxDimFlashing.Name = "checkBoxDimFlashing";
             this.checkBoxDimFlashing.Size = new System.Drawing.Size(95, 19);
             this.checkBoxDimFlashing.TabIndex = 9;
-            this.checkBoxDimFlashing.Text = "Dim Flashing";
+            this.checkBoxDimFlashing.Text = "降低閃光強度";
             this.checkBoxDimFlashing.UseVisualStyleBackColor = true;
             // 
             // linkLabelGLSLShaders
@@ -1035,7 +1026,7 @@
             this.linkLabelGLSLShaders.Size = new System.Drawing.Size(106, 15);
             this.linkLabelGLSLShaders.TabIndex = 14;
             this.linkLabelGLSLShaders.TabStop = true;
-            this.linkLabelGLSLShaders.Text = "Suggested Shaders";
+            this.linkLabelGLSLShaders.Text = "推薦著色器清單";
             this.linkLabelGLSLShaders.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabelGLSLShaders_LinkClicked);
             // 
             // fullscreenMode
@@ -1049,7 +1040,7 @@
             this.fullscreenMode.Size = new System.Drawing.Size(185, 102);
             this.fullscreenMode.TabIndex = 1;
             this.fullscreenMode.TabStop = false;
-            this.fullscreenMode.Text = "Fullscreen Mode";
+            this.fullscreenMode.Text = "全螢幕模式";
             // 
             // windowSize
             // 
@@ -1064,7 +1055,7 @@
             this.windowSize.Size = new System.Drawing.Size(177, 102);
             this.windowSize.TabIndex = 0;
             this.windowSize.TabStop = false;
-            this.windowSize.Text = "Window Size";
+            this.windowSize.Text = "視窗大小";
             // 
             // windowSizeX
             // 
@@ -1091,7 +1082,7 @@
             this.groupBoxSound.Size = new System.Drawing.Size(202, 305);
             this.groupBoxSound.TabIndex = 8;
             this.groupBoxSound.TabStop = false;
-            this.groupBoxSound.Text = "Sound";
+                        this.groupBoxSound.Text = "音效設定";
             // 
             // groupBoxAudioChannels
             // 
@@ -1103,7 +1094,7 @@
             this.groupBoxAudioChannels.Size = new System.Drawing.Size(190, 54);
             this.groupBoxAudioChannels.TabIndex = 0;
             this.groupBoxAudioChannels.TabStop = false;
-            this.groupBoxAudioChannels.Text = "Audio Channels";
+            this.groupBoxAudioChannels.Text = "聲道選擇";
             // 
             // groupBoxGameplay
             // 
@@ -1128,7 +1119,7 @@
             this.groupBoxGameplay.Size = new System.Drawing.Size(202, 380);
             this.groupBoxGameplay.TabIndex = 4;
             this.groupBoxGameplay.TabStop = false;
-            this.groupBoxGameplay.Text = "Gameplay";
+            this.groupBoxGameplay.Text = "遊戲玩法";
             // 
             // linkLabelMajorFixes
             // 
@@ -1147,8 +1138,7 @@
             this.labelHoverNote.Name = "labelHoverNote";
             this.labelHoverNote.Size = new System.Drawing.Size(797, 23);
             this.labelHoverNote.TabIndex = 5;
-            this.labelHoverNote.Text = "NOTE: You can hover over an option to get a more detailed description of what eac" +
-    "h setting does.";
+            this.labelHoverNote.Text = "提示：將滑鼠游標停留在選項上方，即可查看各項設定的詳細功能說明。";
             this.labelHoverNote.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // labelMSUCopy
@@ -1157,7 +1147,7 @@
             this.labelMSUCopy.Name = "labelMSUCopy";
             this.labelMSUCopy.Size = new System.Drawing.Size(797, 23);
             this.labelMSUCopy.TabIndex = 6;
-            this.labelMSUCopy.Text = "Copying MSU Files...";
+            this.labelMSUCopy.Text = "正在複製 MSU 音軌檔案...";
             this.labelMSUCopy.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.labelMSUCopy.Visible = false;
             // 
@@ -1176,7 +1166,7 @@
             this.labelLanguage.Name = "labelLanguage";
             this.labelLanguage.Size = new System.Drawing.Size(62, 15);
             this.labelLanguage.TabIndex = 9;
-            this.labelLanguage.Text = "Language:";
+            this.labelLanguage.Text = "遊戲語言：";
             // 
             // settingsForm
             // 
@@ -1205,7 +1195,7 @@
             this.Name = "settingsForm";
             this.Padding = new System.Windows.Forms.Padding(6);
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Settings";
+            this.Text = "設定";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.formClosing);
             this.general.ResumeLayout(false);
             this.general.PerformLayout();

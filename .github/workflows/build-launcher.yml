@@ -1,0 +1,30 @@
+name: Build CHT Launcher
+
+on:
+  push:
+    branches: [ master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Restore NuGet packages
+        run: nuget restore "Zelda 3 Launcher.sln"
+
+      - name: Build Release
+        run: msbuild "Zelda 3 Launcher.sln" /p:Configuration=Release
+        env:
+          MSBUILDDISABLENODEREUSE: 1
+
+      - name: Upload Launcher Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Zelda3-Launcher-CHT
+          path: "**/bin/Release/*.exe"

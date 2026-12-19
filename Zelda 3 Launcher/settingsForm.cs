@@ -153,7 +153,7 @@ namespace Zelda_3_Launcher
 
         private void buttonReset_Click(object sender, EventArgs e)
         {
-            this.buttonReset.Text = "Resetting...";
+            this.buttonReset.Text = "重設中...";
 
             this.Enabled = false;
 
@@ -162,7 +162,7 @@ namespace Zelda_3_Launcher
             if (answer == DialogResult.No)
             {
                 this.Enabled = true;
-                this.buttonReset.Text = "Reset";
+                this.buttonReset.Text = "重設";
                 return;
             }
 
@@ -189,7 +189,7 @@ namespace Zelda_3_Launcher
 
             this.Enabled = true;
 
-            this.buttonReset.Text = "Reset";
+            this.buttonReset.Text = "重設";
 
             saving = false;
         }
@@ -272,7 +272,7 @@ namespace Zelda_3_Launcher
 
         private void buttonSave_Click(object sender, EventArgs e)
         {
-            buttonSave.Text = "Saving...";
+            buttonSave.Text = "儲存中...";
 
             groupBoxGameplay.Enabled = false;
             general.Enabled = false;

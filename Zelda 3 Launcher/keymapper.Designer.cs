@@ -229,7 +229,7 @@
             this.groupBoxController.Size = new System.Drawing.Size(698, 337);
             this.groupBoxController.TabIndex = 3;
             this.groupBoxController.TabStop = false;
-            this.groupBoxController.Text = "Controller";
+            this.groupBoxController.Text = "控制器";
             this.toolTip1.SetToolTip(this.groupBoxController, resources.GetString("groupBoxController.ToolTip"));
             // 
             // buttonAssignAll
@@ -240,7 +240,7 @@
             this.buttonAssignAll.Name = "buttonAssignAll";
             this.buttonAssignAll.Size = new System.Drawing.Size(134, 25);
             this.buttonAssignAll.TabIndex = 9;
-            this.buttonAssignAll.Text = "Assign All Input";
+            this.buttonAssignAll.Text = "指定全部按鍵";
             this.toolTip1.SetToolTip(this.buttonAssignAll, "Set each input sequentially (hit ESC to skip to the next input)");
             this.buttonAssignAll.UseVisualStyleBackColor = true;
             this.buttonAssignAll.Click += new System.EventHandler(this.buttonAssignAll_Click);
@@ -254,7 +254,7 @@
             this.groupBoxInput.Size = new System.Drawing.Size(87, 72);
             this.groupBoxInput.TabIndex = 12;
             this.groupBoxInput.TabStop = false;
-            this.groupBoxInput.Text = "Input Type";
+            this.groupBoxInput.Text = "輸入裝置";
             this.toolTip1.SetToolTip(this.groupBoxInput, "Select the input type you want to configure");
             // 
             // radioButtonController
@@ -265,7 +265,7 @@
             this.radioButtonController.Name = "radioButtonController";
             this.radioButtonController.Size = new System.Drawing.Size(78, 19);
             this.radioButtonController.TabIndex = 1;
-            this.radioButtonController.Text = "Controller";
+            this.radioButtonController.Text = "遊戲手把";
             this.radioButtonController.UseVisualStyleBackColor = true;
             // 
             // radioButtonKeyboard
@@ -277,7 +277,7 @@
             this.radioButtonKeyboard.Size = new System.Drawing.Size(75, 19);
             this.radioButtonKeyboard.TabIndex = 0;
             this.radioButtonKeyboard.TabStop = true;
-            this.radioButtonKeyboard.Text = "Keyboard";
+            this.radioButtonKeyboard.Text = "鍵盤";
             this.radioButtonKeyboard.UseVisualStyleBackColor = true;
             this.radioButtonKeyboard.CheckedChanged += new System.EventHandler(this.InputType_CheckedChanged);
             // 
@@ -296,7 +296,7 @@
             this.groupBoxCheats.Size = new System.Drawing.Size(210, 140);
             this.groupBoxCheats.TabIndex = 6;
             this.groupBoxCheats.TabStop = false;
-            this.groupBoxCheats.Text = "Cheats";
+            this.groupBoxCheats.Text = "金手指";
             // 
             // textBoxKey
             // 
@@ -342,7 +342,7 @@
             this.labelKey.Name = "labelKey";
             this.labelKey.Size = new System.Drawing.Size(80, 15);
             this.labelKey.TabIndex = 5;
-            this.labelKey.Text = "Give One Key:";
+            this.labelKey.Text = "獲得鑰匙：";
             this.toolTip1.SetToolTip(this.labelKey, "If you have no keys, give yourself a single key.");
             // 
             // labelTurbo
@@ -352,7 +352,7 @@
             this.labelTurbo.Name = "labelTurbo";
             this.labelTurbo.Size = new System.Drawing.Size(41, 15);
             this.labelTurbo.TabIndex = 5;
-            this.labelTurbo.Text = "Turbo:";
+            this.labelTurbo.Text = "遊戲加速：";
             this.toolTip1.SetToolTip(this.labelTurbo, "The game plays at an extremely fast speed.");
             // 
             // labelNoClip
@@ -362,7 +362,7 @@
             this.labelNoClip.Name = "labelNoClip";
             this.labelNoClip.Size = new System.Drawing.Size(50, 15);
             this.labelNoClip.TabIndex = 5;
-            this.labelNoClip.Text = "No Clip:";
+            this.labelNoClip.Text = "穿牆模式：";
             this.toolTip1.SetToolTip(this.labelNoClip, "Allows you to walk through walls");
             // 
             // labelLife
@@ -372,7 +372,7 @@
             this.labelLife.Name = "labelLife";
             this.labelLife.Size = new System.Drawing.Size(87, 15);
             this.labelLife.TabIndex = 5;
-            this.labelLife.Text = "Restore Health:";
+            this.labelLife.Text = "恢復生命：";
             this.toolTip1.SetToolTip(this.labelLife, "Restores all health. Holding \"Shift\" when pushing the button will refill your oth" +
         "er resources.");
             // 
@@ -397,7 +397,7 @@
             this.groupBoxGame.Size = new System.Drawing.Size(210, 223);
             this.groupBoxGame.TabIndex = 4;
             this.groupBoxGame.TabStop = false;
-            this.groupBoxGame.Text = "Game Functions";
+            this.groupBoxGame.Text = "遊戲功能";
             // 
             // labelVolumeDown
             // 
@@ -407,7 +407,7 @@
             this.labelVolumeDown.Name = "labelVolumeDown";
             this.labelVolumeDown.Size = new System.Drawing.Size(84, 15);
             this.labelVolumeDown.TabIndex = 7;
-            this.labelVolumeDown.Text = "Volume Down:";
+            this.labelVolumeDown.Text = "調低音量：";
             this.labelVolumeDown.TextAlign = System.Drawing.ContentAlignment.TopRight;
             this.toolTip1.SetToolTip(this.labelVolumeDown, "Decreases the volume output of the game");
             // 
@@ -419,7 +419,7 @@
             this.labelVolumeUp.Name = "labelVolumeUp";
             this.labelVolumeUp.Size = new System.Drawing.Size(68, 15);
             this.labelVolumeUp.TabIndex = 7;
-            this.labelVolumeUp.Text = "Volume Up:";
+            this.labelVolumeUp.Text = "調高音量：";
             this.labelVolumeUp.TextAlign = System.Drawing.ContentAlignment.TopRight;
             this.toolTip1.SetToolTip(this.labelVolumeUp, "Increases the volume output of the game");
             // 
@@ -430,7 +430,7 @@
             this.labelDecreaseWindowSize.Name = "labelDecreaseWindowSize";
             this.labelDecreaseWindowSize.Size = new System.Drawing.Size(127, 15);
             this.labelDecreaseWindowSize.TabIndex = 7;
-            this.labelDecreaseWindowSize.Text = "Decrease Window Size:";
+            this.labelDecreaseWindowSize.Text = "縮小視窗：";
             this.labelDecreaseWindowSize.TextAlign = System.Drawing.ContentAlignment.TopRight;
             this.toolTip1.SetToolTip(this.labelDecreaseWindowSize, "Decrease window scale by a factor of 1");
             // 
@@ -441,7 +441,7 @@
             this.labelIncreaseWindowSize.Name = "labelIncreaseWindowSize";
             this.labelIncreaseWindowSize.Size = new System.Drawing.Size(123, 15);
             this.labelIncreaseWindowSize.TabIndex = 7;
-            this.labelIncreaseWindowSize.Text = "Increase Window Size:";
+            this.labelIncreaseWindowSize.Text = "放大視窗：";
             this.toolTip1.SetToolTip(this.labelIncreaseWindowSize, "Increase window scale by a factor of 1");
             // 
             // checkBoxDim
@@ -451,7 +451,7 @@
             this.checkBoxDim.Name = "checkBoxDim";
             this.checkBoxDim.Size = new System.Drawing.Size(123, 19);
             this.checkBoxDim.TabIndex = 6;
-            this.checkBoxDim.Text = "Dim When Paused";
+            this.checkBoxDim.Text = "暫停時畫面變暗";
             this.toolTip1.SetToolTip(this.checkBoxDim, "If enabled, the game will dim when paused via the special pause key");
             this.checkBoxDim.UseVisualStyleBackColor = true;
             // 
@@ -471,7 +471,7 @@
             this.labelPause.Name = "labelPause";
             this.labelPause.Size = new System.Drawing.Size(41, 15);
             this.labelPause.TabIndex = 5;
-            this.labelPause.Text = "Pause:";
+            this.labelPause.Text = "暫停遊戲：";
             this.toolTip1.SetToolTip(this.labelPause, "Pause the game without opening the menu");
             // 
             // textBoxVolumeDown
@@ -517,7 +517,7 @@
             this.labelReset.Name = "labelReset";
             this.labelReset.Size = new System.Drawing.Size(38, 15);
             this.labelReset.TabIndex = 7;
-            this.labelReset.Text = "Reset:";
+            this.labelReset.Text = "重設遊戲：";
             this.toolTip1.SetToolTip(this.labelReset, "Reset the game");
             // 
             // textBoxReset
@@ -536,7 +536,7 @@
             this.labelReplayToggle.Name = "labelReplayToggle";
             this.labelReplayToggle.Size = new System.Drawing.Size(118, 15);
             this.labelReplayToggle.TabIndex = 5;
-            this.labelReplayToggle.Text = "Toggle Replay Speed:";
+            this.labelReplayToggle.Text = "切換重播速度：";
             this.toolTip1.SetToolTip(this.labelReplayToggle, "Toggle between Turbo and regular speed of the replays.");
             // 
             // labelStopReplay
@@ -546,7 +546,7 @@
             this.labelStopReplay.Name = "labelStopReplay";
             this.labelStopReplay.Size = new System.Drawing.Size(72, 15);
             this.labelStopReplay.TabIndex = 5;
-            this.labelStopReplay.Text = "Stop Replay:";
+            this.labelStopReplay.Text = "停止重播：";
             this.toolTip1.SetToolTip(this.labelStopReplay, "Stop the current replay in progress.");
             // 
             // buttonSave
@@ -555,7 +555,7 @@
             this.buttonSave.Name = "buttonSave";
             this.buttonSave.Size = new System.Drawing.Size(210, 40);
             this.buttonSave.TabIndex = 1;
-            this.buttonSave.Text = "Save";
+            this.buttonSave.Text = "儲存";
             this.toolTip1.SetToolTip(this.buttonSave, "Save all controller settings and close menu");
             this.buttonSave.UseVisualStyleBackColor = true;
             this.buttonSave.Click += new System.EventHandler(this.buttonSave_Click);
@@ -566,7 +566,7 @@
             this.buttonReset.Name = "buttonReset";
             this.buttonReset.Size = new System.Drawing.Size(210, 40);
             this.buttonReset.TabIndex = 2;
-            this.buttonReset.Text = "Reset";
+            this.buttonReset.Text = "重設";
             this.toolTip1.SetToolTip(this.buttonReset, "Reset all controller related settings");
             this.buttonReset.UseVisualStyleBackColor = true;
             this.buttonReset.Click += new System.EventHandler(this.buttonReset_Click);
@@ -577,7 +577,7 @@
             this.buttonCancel.Name = "buttonCancel";
             this.buttonCancel.Size = new System.Drawing.Size(210, 40);
             this.buttonCancel.TabIndex = 0;
-            this.buttonCancel.Text = "Cancel";
+            this.buttonCancel.Text = "取消";
             this.toolTip1.SetToolTip(this.buttonCancel, "Close keymapping utility without saving any changes");
             this.buttonCancel.UseVisualStyleBackColor = true;
             this.buttonCancel.Click += new System.EventHandler(this.buttonCancel_Click);
@@ -614,7 +614,7 @@
             this.groupBoxReplays.Size = new System.Drawing.Size(360, 49);
             this.groupBoxReplays.TabIndex = 5;
             this.groupBoxReplays.TabStop = false;
-            this.groupBoxReplays.Text = "Replays";
+            this.groupBoxReplays.Text = "重播功能";
             // 
             // labelReplaysNote
             // 
@@ -634,7 +634,7 @@
             this.groupBoxReplayControls.Size = new System.Drawing.Size(698, 126);
             this.groupBoxReplayControls.TabIndex = 7;
             this.groupBoxReplayControls.TabStop = false;
-            this.groupBoxReplayControls.Text = "Replay Controls";
+            this.groupBoxReplayControls.Text = "重播控制";
             // 
             // label1
             // 
@@ -644,7 +644,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(426, 15);
             this.label1.TabIndex = 0;
-            this.label1.Text = "The game has an integrated replay/savestate system. Here are the controls:";
+            this.label1.Text = "本遊戲內建重播／即時存檔系統，操作按鍵說明如下：";
             // 
             // groupBoxPerformance
             // 
@@ -657,7 +657,7 @@
             this.groupBoxPerformance.Size = new System.Drawing.Size(332, 49);
             this.groupBoxPerformance.TabIndex = 8;
             this.groupBoxPerformance.TabStop = false;
-            this.groupBoxPerformance.Text = "Performance";
+            this.groupBoxPerformance.Text = "效能設定";
             // 
             // labelToggleRenderer
             // 
@@ -666,7 +666,7 @@
             this.labelToggleRenderer.Name = "labelToggleRenderer";
             this.labelToggleRenderer.Size = new System.Drawing.Size(95, 15);
             this.labelToggleRenderer.TabIndex = 9;
-            this.labelToggleRenderer.Text = "Toggle Renderer:";
+            this.labelToggleRenderer.Text = "切換渲染器：";
             // 
             // labelToggleFPS
             // 
@@ -675,7 +675,8 @@
             this.labelToggleFPS.Name = "labelToggleFPS";
             this.labelToggleFPS.Size = new System.Drawing.Size(64, 15);
             this.labelToggleFPS.TabIndex = 10;
-            this.labelToggleFPS.Text = "ToggleFPS:";
+            this.labelToggleFPS.Text = "切換FPS顯示：";
+
             // 
             // textBoxRenderer
             // 
@@ -720,7 +721,7 @@
             this.Name = "keymapper";
             this.Padding = new System.Windows.Forms.Padding(6);
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Keymapper Utility";
+            this.Text = "按鍵映射工具";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.formClosing);
             ((System.ComponentModel.ISupportInitialize)(this.pictureController)).EndInit();
             this.groupBoxController.ResumeLayout(false);
