@@ -30,7 +30,7 @@ namespace Zelda_3_Launcher
                 MessageBox.Show("啟動遊戲時發生錯誤。\n\n詳細資訊請參閱：" + Path.Combine(Program.currentDirectory, "zelda3.log"));
             }
 
-            this.launch.Text = "啟動 眾神的三角神力";
+            this.launch.Text = "啟動遊戲";
             this.Enabled = true;
 
             this.build.Enabled = true;
@@ -76,7 +76,7 @@ namespace Zelda_3_Launcher
                 return;
             }
 
-            using (ProgressForm downloadTCC = new("Downloading TCC", "Downloading TCC build tools..."))
+            using (ProgressForm downloadTCC = new("Downloading TCC", "正在下載 TCC 建置工具..."))
             {
                 if (downloadTCC.ShowDialog() == DialogResult.OK)
                 {
@@ -84,7 +84,7 @@ namespace Zelda_3_Launcher
                 }
             }
 
-            using (ProgressForm downloadSDL2 = new("Downloading SDL2", "Downloading SDL2..."))
+            using (ProgressForm downloadSDL2 = new("Downloading SDL2", "正在下載 SDL2..."))
             {
                 if (downloadSDL2.ShowDialog() == DialogResult.OK)
                 {
@@ -92,14 +92,14 @@ namespace Zelda_3_Launcher
                 }
             }
 
-            using (ProgressForm downloadPython = new("Downloading Python", "Downloading Python..."))
+            using (ProgressForm downloadPython = new("Downloading Python", "正在下載 Python..."))
             {
                 if (downloadPython.ShowDialog() == DialogResult.OK)
                 {
                     downloadPython.Dispose();
                 }
             }
-            using (ProgressForm downloadPip = new("Downloading pip", "Downloading pip..."))
+            using (ProgressForm downloadPip = new("Downloading pip", "正在下載 pip..."))
             {
                 if (downloadPip.ShowDialog() == DialogResult.OK)
                 {
@@ -299,7 +299,7 @@ namespace Zelda_3_Launcher
             this.launch.Name = "launch";
             this.launch.Size = new System.Drawing.Size(175, 50);
             this.launch.TabIndex = 0;
-            this.launch.Text = "啟動 眾神的三角神力";
+            this.launch.Text = "啟動 薩爾達傳說-眾神的三角神力";
             this.launch.UseVisualStyleBackColor = true;
             this.launch.Click += new System.EventHandler(this.Launch_click);
             // 

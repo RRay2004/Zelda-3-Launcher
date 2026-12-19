@@ -75,10 +75,10 @@ namespace Zelda_3_Launcher
                     }
                     else
                     {
-                        var answer = MessageBox.Show("ROM hash is not valid for the English (US) version.\n\n" +
-                            "The hash of the file selected is " + hashCheck.yourHash + ".\n\n" + 
-                            "The correct hash is " + hashCheck.hash + ".\n\n" +
-                            "Would you like to select another?", "Invalid ROM Hash", MessageBoxButtons.YesNo, MessageBoxIcon.Error);
+                        var answer = MessageBox.Show("此 ROM 檔案的雜湊值與英文（美版）不相符。\n\n" +
+                            "您選擇的檔案雜湊值為：" + hashCheck.yourHash + "\n\n" + 
+                            "正確的雜湊值應為：" + hashCheck.hash + "\n\n" +
+                            "是否要重新選擇其他檔案？", "無效的 ROM 雜湊值", MessageBoxButtons.YesNo, MessageBoxIcon.Error);
                         if (answer == DialogResult.No) exit = true;
                     }
                 }
@@ -94,7 +94,7 @@ namespace Zelda_3_Launcher
 
             if (!IsConnectedToInternet())
             {
-                MessageBox.Show("Unable to connect to the internet.\n\nPlease ensure you have a stable internet connection before updating your repository.", "No Connection", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("無法連線至網際網路。\n\n更新儲存庫前，請確認您的網路連線穩定。", "無網路連線", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 this.Dispose();
                 return;
             }
@@ -205,8 +205,8 @@ namespace Zelda_3_Launcher
             catch (Exception ex)
             {
                 MessageBox.Show(
-                    $"The download failed:\n\n{ex.Message}",
-                    "Download Error",
+                    $"下載失敗：\n\n{ex.Message}",
+                    "下載錯誤",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
 
@@ -266,8 +266,8 @@ namespace Zelda_3_Launcher
             catch (Exception ex)
             {
                 MessageBox.Show(
-                    $"The download failed:\n\n{ex.Message}",
-                    "Download Error",
+                    $"下載失敗：\n\n{ex.Message}",
+                    "下載錯誤",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
 
@@ -327,8 +327,8 @@ namespace Zelda_3_Launcher
             catch (Exception ex)
             {
                 MessageBox.Show(
-                    $"The download failed:\n\n{ex.Message}",
-                    "Download Error",
+                    $"下載失敗：\n\n{ex.Message}",
+                    "下載錯誤",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
 
@@ -441,8 +441,8 @@ namespace Zelda_3_Launcher
             catch (HttpRequestException)
             {
                 MessageBox.Show(
-                    "Unable to download the file. Please ensure you have a stable internet connection.",
-                    "Download Error",
+                    "無法下載檔案，請確認您的網路連線是否穩定。",
+                    "下載錯誤",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
 
@@ -451,8 +451,8 @@ namespace Zelda_3_Launcher
             catch (Exception ex)
             {
                 MessageBox.Show(
-                    $"The download failed:\n\n{ex.Message}",
-                    "Download Error",
+                    $"下載失敗：\n\n{ex.Message}",
+                    "下載錯誤",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
 

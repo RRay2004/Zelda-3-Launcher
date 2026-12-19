@@ -159,7 +159,7 @@
             // disableFrameDelay
             // 
             this.disableFrameDelay.AutoSize = true;
-            this.disableFrameDelay.Location = new System.Drawing.Point(99, 47);
+            this.disableFrameDelay.Location = new System.Drawing.Point(140, 47);
             this.disableFrameDelay.Name = "disableFrameDelay";
             this.disableFrameDelay.Size = new System.Drawing.Size(132, 19);
             this.disableFrameDelay.TabIndex = 4;
@@ -241,7 +241,7 @@
             // performance
             // 
             this.performance.AutoSize = true;
-            this.performance.Location = new System.Drawing.Point(99, 22);
+            this.performance.Location = new System.Drawing.Point(140, 22);
             this.performance.Name = "performance";
             this.performance.Size = new System.Drawing.Size(132, 19);
             this.performance.TabIndex = 1;
@@ -960,17 +960,17 @@
             // 
             this.comboBoxLanguage.FormattingEnabled = true;
             this.comboBoxLanguage.Items.AddRange(new object[] {
-            "荷蘭文",
-            "英文 (歐版)",
-            "英文 (Redux 修正版)",
-            "英文 (美版)",
-            "法文 (加拿大)",
-            "法文 (歐版)",
-            "德文",
-            "波蘭文",
-            "葡萄牙文",
-            "西班牙文",
-            "瑞典文"});
+            "01-荷蘭文",
+            "02-英文 (歐版)",
+            "03-英文 (Redux 修正版)",
+            "04-英文 (美版)",
+            "05-法文 (加拿大)",
+            "06-法文 (歐版)",
+            "07德文",
+            "08-波蘭文",
+            "09-葡萄牙文",
+            "10-西班牙文",
+            "11-瑞典文"});
             this.comboBoxLanguage.Location = new System.Drawing.Point(76, 421);
             this.comboBoxLanguage.Name = "comboBoxLanguage";
             this.comboBoxLanguage.Size = new System.Drawing.Size(138, 23);

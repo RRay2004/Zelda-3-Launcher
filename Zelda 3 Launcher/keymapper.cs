@@ -161,37 +161,37 @@ namespace Zelda_3_Launcher
 
             if (result.Contains("Shift"))
             {
-                MessageBox.Show("The Shift keys are not recognized by zelda3.exe and thus cannot be used.", "Invalid Input", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("zelda3.exe 無法辨識 Shift 鍵，因此無法指定此按鍵。", "無效的輸入", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return null;
             }
 
             if (result.Contains("Ctrl"))
             {
-                MessageBox.Show("The Control keys are not recognized by zelda3.exe and thus cannot be used.", "Invalid Input", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("zelda3.exe 無法辨識 Ctrl 鍵，因此無法指定此按鍵。", "無效的輸入", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return null;
             }
 
             if (result.Contains("Alt"))
             {
-                MessageBox.Show("The Alt keys are not recognized by zelda3.exe and thus cannot be used.", "Invalid Input", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("zelda3.exe 無法辨識 Alt 鍵，因此無法指定此按鍵。", "無效的輸入", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return null;
             }
 
             if (result.Contains("F") && result.Length == 2 | result.Length == 3)
             {
-                MessageBox.Show("The function keys are utilized by zelda3.exe's replay/savestate functionality and thus cannot be used for other inputs.", "Invalid Input", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("功能鍵（F1–F12）已保留給 zelda3.exe 的重播／即時存檔功能使用，因此無法指定為其他按鍵。", "無效的輸入", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return null;
             }
 
             if (result.IsNumeric())
             {
-                MessageBox.Show("The number keys are utilized by zelda3.exe's replay/savestate functionality and thus cannot be used for other inputs.", "Invalid Input", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("數字鍵已保留給 zelda3.exe 的重播／即時存檔功能使用，因此無法指定為其他按鍵。", "無效的輸入", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return null;
             }
 
             if (result.Equals("-") | result.Equals("=") | result.Equals("Backspace"))
             {
-                MessageBox.Show("The " + result + " key is utilized by zelda3.exe's replay/savestate functionality and thus cannot be used for other inputs.", "Invalid Input", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(result + " 鍵已保留給 zelda3.exe 的重播／即時存檔功能使用，因此無法指定為其他按鍵。", "無效的輸入", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return null;
             }
 
@@ -452,7 +452,7 @@ namespace Zelda_3_Launcher
 
             if (changed)
             {
-                var answer = MessageBox.Show("Do you want to save your changes to " + selection + " settings?", "Save Changes", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                var answer = MessageBox.Show("是否要儲存您對「" + selection + "」設定所做的變更？", "儲存變更", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
 
                 if (answer == DialogResult.Yes)
                 {
@@ -556,7 +556,7 @@ namespace Zelda_3_Launcher
         {
             if (saving) return;
 
-            var answer = MessageBox.Show("The changes that you have made will not be saved.\n\nDo you wish to continue?", "Confirmation", MessageBoxButtons.YesNo);
+            var answer = MessageBox.Show("您所做的變更將不會被儲存。\n\n確定要繼續嗎？", "確認", MessageBoxButtons.YesNo);
 
             if (answer == DialogResult.No) e.Cancel = true;
 

@@ -25,7 +25,7 @@ namespace Zelda_3_Launcher
             }
             catch
             {
-                var answer = MessageBox.Show("INI file is corrupted and preventing the settings menu from loading.\n\nDo you want to restore to default settings?", "Corrupted Settings", MessageBoxButtons.YesNo);
+                var answer = MessageBox.Show("INI 設定檔已損毀，導致無法載入設定選單。\n\n是否要還原為預設設定？", "設定檔損毀", MessageBoxButtons.YesNo);
 
                 if (answer == DialogResult.No)
                 {
@@ -49,8 +49,8 @@ namespace Zelda_3_Launcher
             if (!File.Exists(Path.Combine(Program.repoDir, "assets", "dialogue_" + language.abbreviated + ".txt")) &&
                 !File.Exists(Path.Combine(Program.repoDir, "assets", "font_" + language.abbreviated + ".png")))
             {
-                var answer = MessageBox.Show("A " + comboBoxLanguage.Text + " ROM is required to extract the dialogue and unique font.\n\n" +
-                    "Would you like to select one now?", comboBoxLanguage.Text + " ROM Required", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                var answer = MessageBox.Show("需要提供「" + comboBoxLanguage.Text + "」版本的 ROM，才能提取遊戲對話與專屬字型。\n\n" +
+                    "是否要立即選擇檔案？", "需要 " + comboBoxLanguage.Text + " ROM", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
 
                 if (answer == DialogResult.No)
                 {
@@ -75,10 +75,10 @@ namespace Zelda_3_Launcher
                             }
                             else
                             {
-                                answer = MessageBox.Show("ROM hash is not valid for the " + language.full + " version.\n\n" +
-                                    "The hash of the file selected is " + hashCheck.yourHash + ".\n\n" +
-                                    "The correct hash is " + hashCheck.hash + ".\n\n" +
-                                    "Would you like to select another?", "Invalid ROM Hash", MessageBoxButtons.YesNo, MessageBoxIcon.Error); ;
+                                answer = MessageBox.Show("此 ROM 檔案的雜湊值與「" + language.full + "」版本不相符。\n\n" +
+                                    "您選擇的檔案雜湊值為：" + hashCheck.yourHash + "\n\n" +
+                                    "正確的雜湊值應為：" + hashCheck.hash + "\n\n" +
+                                    "是否要重新選擇其他檔案？", "無效的 ROM 雜湊值", MessageBoxButtons.YesNo, MessageBoxIcon.Error);
                                 if (answer == DialogResult.No)
                                 {
                                     comboBoxLanguage.SelectedIndex = 3;
@@ -92,13 +92,13 @@ namespace Zelda_3_Launcher
 
                 if (runProcess("cmd.exe", "/C cd .\\assets && python restool.py --extract-dialogue -r " + language.full.ToLower() + ".sfc"))
                 {
-                    MessageBox.Show("Error occurred while extracting dialog.\n\nPlease refer to " + Path.Combine(Program.currentDirectory, "zelda3.log") + " for further details.");
+                    MessageBox.Show("提取遊戲對話時發生錯誤。\n\n詳細資訊請參閱：" + Path.Combine(Program.currentDirectory, "zelda3.log"));
                     return;
                 }
 
                 if (runProcess("cmd.exe", @"/C cd .\assets && python restool.py --languages=" + language.abbreviated))
                 {
-                    MessageBox.Show("Error occurred while generating language files.\n\nPlease refer to " + Path.Combine(Program.currentDirectory, "zelda3.log") + " for further details.");
+                    MessageBox.Show("產生語言檔案時發生錯誤。\n\n詳細資訊請參閱：" + Path.Combine(Program.currentDirectory, "zelda3.log"));
                     return;
                 }
             }
@@ -157,7 +157,7 @@ namespace Zelda_3_Launcher
 
             this.Enabled = false;
 
-            var answer = MessageBox.Show("This will reset the INI file immediately and cannot be reversed.\n\nDo you wish to continue?", "Confirmation", MessageBoxButtons.YesNo);
+            var answer = MessageBox.Show("此操作將會立即重設 INI 設定檔且無法復原。\n\n確定要繼續嗎？", "確認", MessageBoxButtons.YesNo);
 
             if (answer == DialogResult.No)
             {
@@ -173,7 +173,7 @@ namespace Zelda_3_Launcher
             }
             catch
             {
-                answer = MessageBox.Show("INI backup file is corrupted and preventing the settings menu from loading.\n\nDo you want to download a clean copy from the zelda3 repository?", "Corrupted Settings", MessageBoxButtons.YesNo);
+                answer = MessageBox.Show("INI 備份檔已損毀，導致無法載入設定選單。\n\n是否要從 zelda3 儲存庫下載乾淨的原始檔案？", "設定檔損毀", MessageBoxButtons.YesNo);
 
                 if (answer == DialogResult.No)
                 {
@@ -237,8 +237,8 @@ namespace Zelda_3_Launcher
 
             if (!ProgressForm.IsConnectedToInternet())
             {
-                MessageBox.Show("Your INI backup file is missing and you are unable to connect to the internet to download a fresh copy.\n\nPlease ensure you have a stable internet connection before attempting to reset settings.",
-                    "No Connection", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("找不到您的 INI 備份檔，且目前無法連線至網際網路以下載新的原始檔案。\n\n在嘗試重設設定前，請先確認您的網路連線穩定。",
+                    "無網路連線", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 
@@ -293,7 +293,7 @@ namespace Zelda_3_Launcher
         {
             if (saving) return;
 
-            var answer = MessageBox.Show("The changes that you have made will not be saved.\n\nDo you wish to continue?", "Confirmation", MessageBoxButtons.YesNo);
+            var answer = MessageBox.Show("您所做的變更將不會被儲存。\n\n確定要繼續嗎？", "確認", MessageBoxButtons.YesNo);
 
             if (answer == DialogResult.No) e.Cancel = true;
 
@@ -805,12 +805,12 @@ namespace Zelda_3_Launcher
                     }
                     catch
                     {
-                        var answer = MessageBox.Show("A symlink could not be created.\n\n" +
-                            "It could be due to a lack of privileges, so running as administrator could allow for symlink creation. " +
-                            "If you are already running the launcher as an administrator, your problem is likely filesystem related and cannot be avoided.\n\n" +
-                            "At this point, you can copy the files instead of creating a symlink, but this will take up more space on your drive. " +
-                            "Alternatively, you can choose to not copy the files over and the MSU directory setting will not be saved at which point you can restart the launcher as administrator and attempt again.\n\n" +
-                            "Would you like to copy the files instead?", "Symlink Creation Failed", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+                        var answer = MessageBox.Show("無法建立符號連結（Symlink）。\n\n" +
+                            "這可能是因為權限不足所致，嘗試「以系統管理員身分執行」啟動器或許能解決此問題。" +
+                            "如果您已經是以系統管理員身分執行，則可能是檔案系統不支援所導致，無法避免。\n\n" +
+                            "現在您可以選擇直接複製檔案來代替建立符號連結，但這會佔用較多的硬碟空間。" +
+                            "或者您也可以選擇不複製檔案（此時將不會儲存 MSU 資料夾設定），以便您改用系統管理員身分重新啟動程式後再試一次。\n\n" +
+                            "是否要改用直接複製檔案的方式？", "建立符號連結失敗", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
 
                         if (answer == DialogResult.Yes)
                         {
@@ -951,7 +951,7 @@ namespace Zelda_3_Launcher
 
             if (!result.FileName.EndsWith(".zspr"))
             {
-                MessageBox.Show("Selected file must be of the .zspr format.", "Invalid File Type", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("所選檔案必須為 .zspr 格式。", "無效的檔案類型", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 
@@ -969,7 +969,7 @@ namespace Zelda_3_Launcher
 
             if (!result.FileName.EndsWith(".glsl") && !result.FileName.EndsWith(".glslp"))
             {
-                MessageBox.Show("Selected file must be of the .glsl or .glslp formats.", "Invalid File Type", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("所選檔案必須為 .glsl 或 .glslp 格式。", "無效的檔案類型", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 
@@ -986,7 +986,7 @@ namespace Zelda_3_Launcher
             {
                 if (Directory.GetFiles(result.SelectedPath, "*.opuz").Length.Equals(0))
                 {
-                    MessageBox.Show("No MSU files were found in the selected directory. Please verify the correct folder was selected and that the proper .pcm or .opuz files are available.", "No MSU Files Found", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show("在所選的資料夾中找不到 MSU 音軌檔案。請確認是否選擇了正確的資料夾，且內含對應的 .pcm 或 .opuz 檔案。", "找不到 MSU 檔案", MessageBoxButtons.OK, MessageBoxIcon.Error);
                     return;
                 }
             }
