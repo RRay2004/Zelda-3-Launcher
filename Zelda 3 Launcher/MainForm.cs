@@ -299,7 +299,7 @@ namespace Zelda_3_Launcher
             this.launch.Name = "launch";
             this.launch.Size = new System.Drawing.Size(175, 50);
             this.launch.TabIndex = 0;
-            this.launch.Text = "啟動 薩爾達傳說-眾神的三角神力";
+            this.launch.Text = "啟動遊戲";
             this.launch.UseVisualStyleBackColor = true;
             this.launch.Click += new System.EventHandler(this.Launch_click);
             // 
@@ -311,7 +311,7 @@ namespace Zelda_3_Launcher
             this.settings.Name = "settings";
             this.settings.Size = new System.Drawing.Size(175, 50);
             this.settings.TabIndex = 2;
-            this.settings.Text = "設定";
+            this.settings.Text = "功能設定";
             this.settings.UseVisualStyleBackColor = true;
             this.settings.Click += new System.EventHandler(this.Settings_click);
             // 

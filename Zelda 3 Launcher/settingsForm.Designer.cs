@@ -159,7 +159,7 @@
             // disableFrameDelay
             // 
             this.disableFrameDelay.AutoSize = true;
-            this.disableFrameDelay.Location = new System.Drawing.Point(140, 47);
+            this.disableFrameDelay.Location = new System.Drawing.Point(135, 47);
             this.disableFrameDelay.Name = "disableFrameDelay";
             this.disableFrameDelay.Size = new System.Drawing.Size(132, 19);
             this.disableFrameDelay.TabIndex = 4;
@@ -241,7 +241,7 @@
             // performance
             // 
             this.performance.AutoSize = true;
-            this.performance.Location = new System.Drawing.Point(140, 22);
+            this.performance.Location = new System.Drawing.Point(135, 22);
             this.performance.Name = "performance";
             this.performance.Size = new System.Drawing.Size(132, 19);
             this.performance.TabIndex = 1;
@@ -924,7 +924,7 @@
             // linkLabelCustomSprites
             // 
             this.linkLabelCustomSprites.AutoSize = true;
-            this.linkLabelCustomSprites.Location = new System.Drawing.Point(230, 210);
+            this.linkLabelCustomSprites.Location = new System.Drawing.Point(260, 210);
             this.linkLabelCustomSprites.Name = "linkLabelCustomSprites";
             this.linkLabelCustomSprites.Size = new System.Drawing.Size(144, 15);
             this.linkLabelCustomSprites.TabIndex = 11;
@@ -1021,7 +1021,7 @@
             // linkLabelGLSLShaders
             // 
             this.linkLabelGLSLShaders.AutoSize = true;
-            this.linkLabelGLSLShaders.Location = new System.Drawing.Point(268, 264);
+            this.linkLabelGLSLShaders.Location = new System.Drawing.Point(260, 264);
             this.linkLabelGLSLShaders.Name = "linkLabelGLSLShaders";
             this.linkLabelGLSLShaders.Size = new System.Drawing.Size(106, 15);
             this.linkLabelGLSLShaders.TabIndex = 14;
